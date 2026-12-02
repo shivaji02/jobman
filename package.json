@@ -6,6 +6,7 @@
   "scripts": {
     "apply": "node src/index.js run-all",
     "apply:dry": "node src/index.js run-all --dry-run",
+    "find": "node src/index.js find --no-dashboard",
     "parallel": "node src/index.js parallel",
     "parallel:dry": "node src/index.js parallel --dry-run",
     "bench": "node scripts/bench-parallel.js",

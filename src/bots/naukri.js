@@ -15,9 +15,17 @@ const { classifyLocation, SEARCH_CITIES } = require('../core/location');
 const { waitForSuccess, capture, evidenceNote } = require('../core/evidence');
 const { emptyResults, admit, claimGate, offerIfUncertain } = require('../core/disposition');
 const { planAnswers, answerFor } = require('../core/screening');
+const {
+  MAX_APPS_PER_RUN: DEFAULT_MAX_APPS,
+  NAUKRI_QUERIES,
+  PUNE_NEAR_MISS_MIN_TITLE_SCORE,
+  MAX_EXPERIENCE_YEARS,
+  MIN_EXPERIENCE_YEARS,
+  MAX_REVIEW_TABS,
+} = require('../core/constants');
 
-const QUERIES = ['react native developer', 'react native engineer', 'react native', 'cross platform mobile developer', 'mobile developer', 'frontend engineer react', 'full stack developer node react'];
-const MAX_APPS_PER_RUN = Number(process.env.JOBMAN_MAX_APPS) || 30;
+const QUERIES = NAUKRI_QUERIES;
+const MAX_APPS_PER_RUN = DEFAULT_MAX_APPS;
 const MAX_SCREENING_ROUNDS = 10;
 
 const { RESUME_RN, RESUME_FS, selectResume: pickResume } = require('../core/resume');
@@ -897,6 +905,7 @@ async function run({ profile = {}, dedup, dryRun, newPage, browser, approvedJobs
   const doneSearches = (st.doneSearches = st.doneSearches || new Set());
   const seenThisRun = (st.seen = st.seen || new Set()); // same job shows up under several city/query searches
   const tabs = createTabTracker('naukri');
+  let reviewTabCount = 0;
   const page = await newPage();
   await blockHeavyAssets(page);
   const log = (card, status, notes) => {
@@ -935,15 +944,49 @@ async function run({ profile = {}, dedup, dryRun, newPage, browser, approvedJobs
 
         const loc = classifyLocation(card.location || '', card.company);
         if (!loc.allowed) {
+          // Pune with strong RN/mobile title: open a tab for manual review.
+          // PUNE_NEAR_MISS_MIN_TITLE_SCORE not applicable here (title regex used instead of scorer)
+          const isRnTitle = /react\s*native|expo|mobile\s*(dev|app|engineer)|cross.?platform/i.test(card.title || '');
+          if (/pune/i.test(card.location || '') && isRnTitle) {
+            const pPage = await browser.newPage().catch(() => null);
+            if (pPage) {
+              await pPage.goto(card.url, { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+              const entry = { ...job, companyUrl: card.url, reason: `manual-apply — ${loc.reason} (tab kept for review)` };
+              results.manualApply.push(entry);
+              tabs.trackManualApply(entry, card.url);
+              log(card, 'manual-apply', `${loc.reason} (tab kept for review)`);
+              logger.info(`[naukri] → Pune near-miss opened for review: ${card.title} @ ${card.company}`);
+            } else {
+              job.reason = loc.reason;
+              results.skipped.push(job);
+              log(card, 'skipped', loc.reason);
+            }
+            continue;
+          }
           job.reason = loc.reason;
           results.skipped.push(job);
           log(card, 'skipped', loc.reason);
           continue;
         }
 
+        // Minimum title signal to open a review tab (avoids burning slots on QA/BA roles).
+        const hasRelevantTitle = /react\s*native|expo|mobile\s*(dev|app|eng)|cross.?platform|flutter|react\s*(dev|eng|app)|frontend|full.?stack|node/i.test(card.title || '');
+
         const range = parseExperienceRange(card.experienceText);
-        if (range && (range.min > 3.5 || range.max < 1.5)) {
+        if (range && (range.min > MAX_EXPERIENCE_YEARS || range.max < MIN_EXPERIENCE_YEARS)) {
           job.reason = `experience ${card.experienceText} out of range`;
+          if (reviewTabCount < MAX_REVIEW_TABS && hasRelevantTitle) {
+            const rPage = await browser.newPage().catch(() => null);
+            if (rPage) {
+              await rPage.goto(card.url, { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+              reviewTabCount++;
+              const entry = { ...job, companyUrl: card.url, reason: `manual-apply — ${job.reason} (tab kept for review)` };
+              results.manualApply.push(entry);
+              tabs.trackManualApply(entry, card.url);
+              log(card, 'manual-apply', `${job.reason} (tab kept for review)`);
+              continue;
+            }
+          }
           results.skipped.push(job);
           log(card, 'skipped', job.reason);
           continue;
@@ -954,6 +997,18 @@ async function run({ profile = {}, dedup, dryRun, newPage, browser, approvedJobs
           // Card-only evidence for a role-family title → full-description check first.
           if (offerIfUncertain(pipeline, portal, job, card, 'Naukri')) continue;
           job.reason = `score ${score} below threshold`;
+          if (reviewTabCount < MAX_REVIEW_TABS && hasRelevantTitle) {
+            const rPage = await browser.newPage().catch(() => null);
+            if (rPage) {
+              await rPage.goto(card.url, { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+              reviewTabCount++;
+              const entry = { ...job, companyUrl: card.url, reason: `manual-apply — ${job.reason} (tab kept for review)` };
+              results.manualApply.push(entry);
+              tabs.trackManualApply(entry, card.url);
+              log(card, 'manual-apply', `${job.reason} (tab kept for review)`);
+              continue;
+            }
+          }
           results.skipped.push(job);
           log(card, 'skipped', job.reason);
           continue;

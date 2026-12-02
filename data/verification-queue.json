@@ -49,7 +49,7 @@
    "nextRetryAt": "2026-11-17T15:49:44.164Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for abcfinancial.wd5.myworkdayjobs.com until 2026-11-17T15:59:44.164Z (https://abcfinancial.wd5.myworkdayjobs.com/wday/cxs/abcfinancial/ABCFinancialServices/jobs)",
-   "lastSeenAt": "2026-11-23T16:04:53.693Z"
+   "lastSeenAt": "2026-12-02T15:07:34.536Z"
   },
   "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bengaluru-India/Software-Engineering-Senior-Analyst---Cigna-Healthcare_26011124": {
    "key": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bengaluru-India/Software-Engineering-Senior-Analyst---Cigna-Healthcare_26011124",
@@ -83,7 +83,7 @@
    "nextRetryAt": "2026-11-17T15:49:48.073Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-11-17T15:59:48.073Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)",
-   "lastSeenAt": "2026-11-20T10:24:26.732Z"
+   "lastSeenAt": "2026-12-02T15:22:01.434Z"
   },
   "https://statestreet.wd1.myworkdayjobs.com/Global/job/Full-Stack-Engineer---Assistant-Vice-President_R-799763": {
    "key": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Full-Stack-Engineer---Assistant-Vice-President_R-799763",
@@ -134,7 +134,7 @@
    "nextRetryAt": "2026-11-17T15:51:18.641Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "full description not read: description not found on page",
-   "lastSeenAt": "2026-11-23T16:04:16.838Z"
+   "lastSeenAt": "2026-11-27T14:19:18.721Z"
   },
   "https://guidehouse.wd1.myworkdayjobs.com/External/job/QA-Tester---Sitecore-AI-Web-Testing---Automation_45381": {
    "key": "https://guidehouse.wd1.myworkdayjobs.com/External/job/QA-Tester---Sitecore-AI-Web-Testing---Automation_45381",
@@ -287,7 +287,7 @@
    "nextRetryAt": "2026-11-17T15:52:23.239Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for guidehouse.wd1.myworkdayjobs.com until 2026-11-17T16:01:46.190Z (https://guidehouse.wd1.myworkdayjobs.com/wday/cxs/guidehouse/External/jobs)",
-   "lastSeenAt": "2026-11-23T16:04:59.419Z"
+   "lastSeenAt": "2026-11-28T07:06:55.169Z"
   },
   "https://levistraussandco.wd5.myworkdayjobs.com/External/job/Lead-Mobile-Engineer_R-0157547": {
    "key": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/Lead-Mobile-Engineer_R-0157547",
@@ -338,7 +338,7 @@
    "nextRetryAt": "2026-11-17T15:52:33.793Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for abcfinancial.wd5.myworkdayjobs.com until 2026-11-17T16:01:28.056Z (https://abcfinancial.wd5.myworkdayjobs.com/wday/cxs/abcfinancial/ABCFinancialServices/jobs)",
-   "lastSeenAt": "2026-11-23T16:04:59.424Z"
+   "lastSeenAt": "2026-11-26T17:20:28.141Z"
   },
   "https://micron.wd1.myworkdayjobs.com/External/job/SR-AI-ENGINEER--SMAI_JR115955": {
    "key": "https://micron.wd1.myworkdayjobs.com/External/job/SR-AI-ENGINEER--SMAI_JR115955",
@@ -457,7 +457,7 @@
    "nextRetryAt": "2026-11-17T15:53:22.207Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for crowe.wd12.myworkdayjobs.com until 2026-11-17T16:03:22.207Z (https://crowe.wd12.myworkdayjobs.com/wday/cxs/crowe/External_Careers/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:09.957Z"
+   "lastSeenAt": "2026-11-28T05:14:21.535Z"
   },
   "https://statestreet.wd1.myworkdayjobs.com/Global/job/Full-Stack-Developer---Manager_R-799768-2": {
    "key": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Full-Stack-Developer---Manager_R-799768-2",
@@ -559,7 +559,7 @@
    "nextRetryAt": "2026-11-17T15:53:30.576Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for hitachi.wd1.myworkdayjobs.com until 2026-11-17T16:03:30.575Z (https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:14.276Z"
+   "lastSeenAt": "2026-12-02T15:07:38.384Z"
   },
   "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer-III-----Senior-Full-Stack-Engineer_182556": {
    "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer-III-----Senior-Full-Stack-Engineer_182556",
@@ -660,7 +660,7 @@
    "nextRetryAt": "2026-11-17T16:29:01.975Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "full description not read: description not found on page",
-   "lastSeenAt": "2026-11-23T15:21:32.071Z"
+   "lastSeenAt": "2026-12-02T15:22:44.689Z"
   },
   "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Hyderabad--Eco-Park/Full-Stack-Java-Developer---Spring-Boot--Angular-React---Microservices_JR1044358": {
    "key": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Hyderabad--Eco-Park/Full-Stack-Java-Developer---Spring-Boot--Angular-React---Microservices_JR1044358",
@@ -677,7 +677,7 @@
    "nextRetryAt": "2026-11-17T17:17:28.557Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for synechron.wd1.myworkdayjobs.com until 2026-11-17T17:27:28.556Z (https://synechron.wd1.myworkdayjobs.com/wday/cxs/synechron/SynechronCareers/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:03.715Z"
+   "lastSeenAt": "2026-11-24T09:23:44.853Z"
   },
   "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/Lead-Software-Engineer---Full-stack-Lead---PA26ITOFFQ3067_R43596": {
    "key": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/Lead-Software-Engineer---Full-stack-Lead---PA26ITOFFQ3067_R43596",
@@ -728,7 +728,7 @@
    "nextRetryAt": "2026-11-17T17:20:23.874Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-11-17T17:26:13.464Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:23.261Z"
+   "lastSeenAt": "2026-11-24T01:19:16.799Z"
   },
   "https://syniverse.wd1.myworkdayjobs.com/SyniverseCareers/job/India-Bangalore/Graduate-Apprentice-Trainee_R0007459": {
    "key": "https://syniverse.wd1.myworkdayjobs.com/SyniverseCareers/job/India-Bangalore/Graduate-Apprentice-Trainee_R0007459",
@@ -1110,7 +1110,8 @@
    "retryCount": 0,
    "nextRetryAt": "2026-11-18T05:22:07.953Z",
    "state": "NEEDS_VERIFICATION",
-   "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)"
+   "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)",
+   "lastSeenAt": "2026-11-28T12:04:39.393Z"
   },
   "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Data-Engineer-2_JR101861": {
    "key": "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Data-Engineer-2_JR101861",
@@ -1126,7 +1127,8 @@
    "retryCount": 0,
    "nextRetryAt": "2026-11-18T05:22:07.954Z",
    "state": "NEEDS_VERIFICATION",
-   "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)"
+   "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)",
+   "lastSeenAt": "2026-11-28T12:04:40.595Z"
   },
   "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Data-Engineer-1_JR101587": {
    "key": "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Data-Engineer-1_JR101587",
@@ -1142,7 +1144,8 @@
    "retryCount": 0,
    "nextRetryAt": "2026-11-18T05:22:07.956Z",
    "state": "NEEDS_VERIFICATION",
-   "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)"
+   "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)",
+   "lastSeenAt": "2026-11-28T12:04:32.082Z"
   },
   "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Front-End---Developer_JR101308": {
    "key": "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Front-End---Developer_JR101308",
@@ -1159,7 +1162,7 @@
    "nextRetryAt": "2026-11-18T05:22:07.957Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)",
-   "lastSeenAt": "2026-11-19T05:36:05.151Z"
+   "lastSeenAt": "2026-11-28T12:04:33.285Z"
   },
   "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Backend-Developer---DLCM-1_JR101048": {
    "key": "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Backend-Developer---DLCM-1_JR101048",
@@ -1176,7 +1179,7 @@
    "nextRetryAt": "2026-11-18T05:22:07.959Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)",
-   "lastSeenAt": "2026-11-19T05:36:06.360Z"
+   "lastSeenAt": "2026-11-28T12:04:34.486Z"
   },
   "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Devops--Backend-Developer_JR101236": {
    "key": "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Devops--Backend-Developer_JR101236",
@@ -1193,7 +1196,7 @@
    "nextRetryAt": "2026-11-18T05:22:07.961Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)",
-   "lastSeenAt": "2026-11-19T05:35:59.711Z"
+   "lastSeenAt": "2026-11-28T12:04:35.739Z"
   },
   "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Devops-Engineer---DLCM-2_JR101057": {
    "key": "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Devops-Engineer---DLCM-2_JR101057",
@@ -1227,7 +1230,7 @@
    "nextRetryAt": "2026-11-18T05:22:07.963Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)",
-   "lastSeenAt": "2026-11-19T05:36:02.229Z"
+   "lastSeenAt": "2026-11-28T12:04:36.989Z"
   },
   "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Pune/EM---EA---GUI-Software-Developer_JR101432": {
    "key": "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Pune/EM---EA---GUI-Software-Developer_JR101432",
@@ -1244,7 +1247,7 @@
    "nextRetryAt": "2026-11-18T05:22:07.964Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for diconium.wd3.myworkdayjobs.com until 2026-11-18T05:32:07.927Z (https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs)",
-   "lastSeenAt": "2026-11-19T05:36:03.422Z"
+   "lastSeenAt": "2026-11-28T12:04:38.189Z"
   },
   "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Fullstack-Web-Developer-1_JR101091": {
    "key": "https://diconium.wd3.myworkdayjobs.com/Embitel_Technologies/job/Bangalore/Fullstack-Web-Developer-1_JR101091",
@@ -1309,7 +1312,7 @@
    "nextRetryAt": "2026-11-19T05:28:10.071Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for aresmgmt.wd1.myworkdayjobs.com until 2026-11-19T05:38:10.070Z (https://aresmgmt.wd1.myworkdayjobs.com/wday/cxs/aresmgmt/External/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:30.515Z"
+   "lastSeenAt": "2026-12-02T15:07:42.791Z"
   },
   "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Software-Engineer-Specialist---Full-Stack_R10269378": {
    "key": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Software-Engineer-Specialist---Full-Stack_R10269378",
@@ -1326,7 +1329,7 @@
    "nextRetryAt": "2026-11-19T05:28:14.058Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for veralto.wd1.myworkdayjobs.com until 2026-11-19T05:38:14.056Z (https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/EskoJobs/jobs)",
-   "lastSeenAt": "2026-11-23T15:01:21.749Z"
+   "lastSeenAt": "2026-12-02T07:32:05.525Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Software-Engineer-II---Java-Full-Stack-React_R-293613": {
    "key": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Software-Engineer-II---Java-Full-Stack-React_R-293613",
@@ -1343,7 +1346,7 @@
    "nextRetryAt": "2026-11-19T05:28:17.672Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for mastercard.wd1.myworkdayjobs.com until 2026-11-19T05:38:17.672Z (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:37.876Z"
+   "lastSeenAt": "2026-12-02T15:07:48.356Z"
   },
   "https://web.wd1.myworkdayjobs.com/ExternalCareerSite/job/Senior-Software-Engineer_R15386-1": {
    "key": "https://web.wd1.myworkdayjobs.com/ExternalCareerSite/job/Senior-Software-Engineer_R15386-1",
@@ -1377,7 +1380,7 @@
    "nextRetryAt": "2026-11-19T05:28:26.063Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for trellix.wd1.myworkdayjobs.com until 2026-11-19T05:38:26.062Z (https://trellix.wd1.myworkdayjobs.com/wday/cxs/trellix/EnterpriseCareers/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:41.427Z"
+   "lastSeenAt": "2026-12-02T15:07:52.443Z"
   },
   "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Software-Engineer-Specialist---Full-Stack_R10269379": {
    "key": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Software-Engineer-Specialist---Full-Stack_R10269379",
@@ -1394,7 +1397,7 @@
    "nextRetryAt": "2026-11-19T05:28:29.813Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for veralto.wd1.myworkdayjobs.com until 2026-11-19T05:38:14.056Z (https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/EskoJobs/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:44.930Z"
+   "lastSeenAt": "2026-12-02T07:32:13.392Z"
   },
   "https://telstra.wd3.myworkdayjobs.com/Telstra_Careers/job/Senior-Software-Engineer---Java--IAM--Security_JR-10175384": {
    "key": "https://telstra.wd3.myworkdayjobs.com/Telstra_Careers/job/Senior-Software-Engineer---Java--IAM--Security_JR-10175384",
@@ -1547,7 +1550,7 @@
    "nextRetryAt": "2026-11-20T10:26:40.229Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for telstra.wd3.myworkdayjobs.com until 2026-11-20T10:36:40.227Z (https://telstra.wd3.myworkdayjobs.com/wday/cxs/telstra/Telstra_Careers/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:26.674Z"
+   "lastSeenAt": "2026-11-25T19:01:37.202Z"
   },
   "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Hyderabad/Fullstack-Data-Engineer---Applied---Agentic-AI-Systems_202607-119679": {
    "key": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Hyderabad/Fullstack-Data-Engineer---Applied---Agentic-AI-Systems_202607-119679",
@@ -1852,7 +1855,7 @@
    "nextRetryAt": "2026-11-21T12:34:11.605Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for salesforce.wd12.myworkdayjobs.com until 2026-11-21T12:44:11.603Z (https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:48.920Z"
+   "lastSeenAt": "2026-12-02T07:32:17.141Z"
   },
   "https://www.foundit.in/job/69383210": {
    "key": "https://www.foundit.in/job/69383210",
@@ -2468,7 +2471,7 @@
    "nextRetryAt": "2026-11-22T20:17:28.333Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "full description not read: description not found on page",
-   "lastSeenAt": "2026-11-23T16:03:17.876Z"
+   "lastSeenAt": "2026-12-01T04:23:10.136Z"
   },
   "https://in.indeed.com/viewjob?jk=697eb4f1c209449f": {
    "key": "https://in.indeed.com/viewjob?jk=697eb4f1c209449f",
@@ -2484,7 +2487,8 @@
    "retryCount": 0,
    "nextRetryAt": "2026-11-22T20:17:32.381Z",
    "state": "NEEDS_VERIFICATION",
-   "lastError": "insufficient evidence: card inconclusive: score 50 on listing card — need the full description"
+   "lastError": "insufficient evidence: card inconclusive: score 50 on listing card — need the full description",
+   "lastSeenAt": "2026-11-25T09:35:30.036Z"
   },
   "https://in.indeed.com/viewjob?jk=0bcb4531baf7235c": {
    "key": "https://in.indeed.com/viewjob?jk=0bcb4531baf7235c",
@@ -2501,7 +2505,7 @@
    "nextRetryAt": "2026-11-22T20:18:32.796Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "full description not read: description not found on page",
-   "lastSeenAt": "2026-11-23T14:59:19.168Z"
+   "lastSeenAt": "2026-11-29T03:43:48.812Z"
   },
   "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Hyderabad-Office-India/Software-Developer-II--Front-end-_REQ-1618": {
    "key": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Hyderabad-Office-India/Software-Developer-II--Front-end-_REQ-1618",
@@ -2518,7 +2522,7 @@
    "nextRetryAt": "2026-11-22T20:18:41.299Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for abcfinancial.wd5.myworkdayjobs.com until 2026-11-22T20:28:37.019Z (https://abcfinancial.wd5.myworkdayjobs.com/wday/cxs/abcfinancial/abcfinancialservices/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:48.923Z"
+   "lastSeenAt": "2026-12-02T15:07:55.509Z"
   },
   "https://in.indeed.com/viewjob?jk=d8d0f3e6ccc3e5d0": {
    "key": "https://in.indeed.com/viewjob?jk=d8d0f3e6ccc3e5d0",
@@ -2535,7 +2539,7 @@
    "nextRetryAt": "2026-11-22T20:18:43.516Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "full description not read: description not found on page",
-   "lastSeenAt": "2026-11-23T16:04:11.722Z"
+   "lastSeenAt": "2026-11-29T03:40:46.067Z"
   },
   "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Sr-Frontend-Engineer-4B_JR10036518": {
    "key": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Sr-Frontend-Engineer-4B_JR10036518",
@@ -5785,7 +5789,7 @@
    "nextRetryAt": "2026-11-23T15:00:34.601Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "circuit open for factset.wd108.myworkdayjobs.com until 2026-11-23T15:10:34.599Z (https://factset.wd108.myworkdayjobs.com/wday/cxs/factset/FactSetCareers/jobs)",
-   "lastSeenAt": "2026-11-23T16:05:52.816Z"
+   "lastSeenAt": "2026-11-24T09:24:29.259Z"
   },
   "https://www.linkedin.com/jobs/view/4492625348": {
    "key": "https://www.linkedin.com/jobs/view/4492625348",
@@ -5835,7 +5839,1581 @@
    "nextRetryAt": "2026-11-23T16:06:21.121Z",
    "state": "NEEDS_VERIFICATION",
    "lastError": "full description not read: description not found on page",
-   "lastSeenAt": "2026-11-23T16:06:21.125Z"
+   "lastSeenAt": "2026-12-02T15:07:38.319Z"
+  },
+  "https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Quality-System-Engineer_R-101946": {
+   "key": "https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Quality-System-Engineer_R-101946",
+   "company": "omnissa",
+   "title": "Frontline Engineer",
+   "url": "https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Quality-System-Engineer_R-101946",
+   "requisitionId": "/job/Bengaluru-India/Quality-System-Engineer_R-101946",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-23T16:16:24.754Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-23T16:16:24.754Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for omnissa.wd501.myworkdayjobs.com until 2026-11-23T16:26:24.751Z (https://omnissa.wd501.myworkdayjobs.com/wday/cxs/omnissa/Omnissa_External_Career_Site/jobs)"
+  },
+  "https://pg.wd5.myworkdayjobs.com/1000/job/HYDERABAD-OFFICE-APAC-PSC-GDOP/Full-Stack-Developer-Software-Engineer_R000162157": {
+   "key": "https://pg.wd5.myworkdayjobs.com/1000/job/HYDERABAD-OFFICE-APAC-PSC-GDOP/Full-Stack-Developer-Software-Engineer_R000162157",
+   "company": "pg",
+   "title": "Full Stack Developer Software Engineer - P&G Careers",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/HYDERABAD-OFFICE-APAC-PSC-GDOP/Full-Stack-Developer-Software-Engineer_R000162157",
+   "requisitionId": "/job/HYDERABAD-OFFICE-APAC-PSC-GDOP/Full-Stack-Developer-Software-Engineer_R000162157",
+   "source": "google",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-24T03:23:27.908Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-24T03:23:27.908Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for pg.wd5.myworkdayjobs.com until 2026-11-24T03:33:27.906Z (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)",
+   "lastSeenAt": "2026-12-01T13:01:22.034Z"
+  },
+  "https://www.naukri.com/job-listings-fullstack-developer-placenet-consultants-puducherry-chennai-3-to-6-years-241126019324": {
+   "key": "https://www.naukri.com/job-listings-fullstack-developer-placenet-consultants-puducherry-chennai-3-to-6-years-241126019324",
+   "company": "Placenet Consultants",
+   "title": "Fullstack Developer",
+   "url": "https://www.naukri.com/job-listings-fullstack-developer-placenet-consultants-puducherry-chennai-3-to-6-years-241126019324",
+   "requisitionId": "",
+   "source": "naukri",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-24T09:22:18.516Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-24T09:22:18.516Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-25T04:07:44.269Z"
+  },
+  "https://www.naukri.com/job-listings-hcl-hiring-java-full-stack-developer-with-react-js-exp-hcltech-bangalore-rural-bengaluru-3-to-8-years-181126013771": {
+   "key": "https://www.naukri.com/job-listings-hcl-hiring-java-full-stack-developer-with-react-js-exp-hcltech-bangalore-rural-bengaluru-3-to-8-years-181126013771",
+   "company": "HCLTech",
+   "title": "HCL Hiring Java Full Stack Developer with React js Exp",
+   "url": "https://www.naukri.com/job-listings-hcl-hiring-java-full-stack-developer-with-react-js-exp-hcltech-bangalore-rural-bengaluru-3-to-8-years-181126013771",
+   "requisitionId": "",
+   "source": "naukri",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T03:49:22.395Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T03:49:22.395Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page"
+  },
+  "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269380": {
+   "key": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269380",
+   "company": "Veralto",
+   "title": "Software Engineer Specialist - Full Stack",
+   "url": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269380",
+   "requisitionId": "/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269380",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T03:57:15.430Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T03:57:15.430Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for veralto.wd1.myworkdayjobs.com until 2026-11-25T04:07:15.426Z (https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/EskoJobs/jobs)"
+  },
+  "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269378": {
+   "key": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269378",
+   "company": "Veralto",
+   "title": "Software Engineer Specialist - Full Stack",
+   "url": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269378",
+   "requisitionId": "/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269378",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T03:57:16.756Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T03:57:16.756Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for veralto.wd1.myworkdayjobs.com until 2026-11-25T04:07:15.426Z (https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/EskoJobs/jobs)"
+  },
+  "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269379": {
+   "key": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269379",
+   "company": "Veralto",
+   "title": "Software Engineer Specialist - Full Stack",
+   "url": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269379",
+   "requisitionId": "/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269379",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T03:57:18.084Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T03:57:18.084Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for veralto.wd1.myworkdayjobs.com until 2026-11-25T04:07:15.426Z (https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/EskoJobs/jobs)"
+  },
+  "https://www.linkedin.com/jobs/view/4493019174": {
+   "key": "https://www.linkedin.com/jobs/view/4493019174",
+   "company": "Bajaj Broking",
+   "title": "Frontend Developer",
+   "url": "https://www.linkedin.com/jobs/view/4493019174/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:00:04.612Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:00:04.612Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-26T03:17:50.392Z"
+  },
+  "https://www.linkedin.com/jobs/view/4492394539": {
+   "key": "https://www.linkedin.com/jobs/view/4492394539",
+   "company": "JioStar",
+   "title": "Software Development Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4492394539/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:00:06.557Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:00:06.557Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-25T19:00:06.561Z"
+  },
+  "https://www.linkedin.com/jobs/view/4494911862": {
+   "key": "https://www.linkedin.com/jobs/view/4494911862",
+   "company": "EdgeVerve",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494911862/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:00:42.221Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:00:42.221Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-28T11:59:34.000Z"
+  },
+  "https://www.linkedin.com/jobs/view/4493763232": {
+   "key": "https://www.linkedin.com/jobs/view/4493763232",
+   "company": "FINVASIA",
+   "title": "Web3 Frontend Developer (React/Next.js)",
+   "url": "https://www.linkedin.com/jobs/view/4493763232/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:00:43.830Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:00:43.830Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page"
+  },
+  "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Software-Engineer---II--Full-Stack-Engineer_R1608332": {
+   "key": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Software-Engineer---II--Full-Stack-Engineer_R1608332",
+   "company": "Bristolmyerssquibb",
+   "title": "Software Engineer - II, Full Stack Engineer - Myworkdayjobs.com",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Software-Engineer---II--Full-Stack-Engineer_R1608332",
+   "requisitionId": "/job/Software-Engineer---II--Full-Stack-Engineer_R1608332",
+   "source": "google",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:00:49.463Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:00:49.463Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for bristolmyerssquibb.wd5.myworkdayjobs.com until 2026-11-25T19:10:49.461Z (https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs)",
+   "lastSeenAt": "2026-12-02T15:07:28.786Z"
+  },
+  "https://in.indeed.com/viewjob?jk=c6cf8aac2a035ee9": {
+   "key": "https://in.indeed.com/viewjob?jk=c6cf8aac2a035ee9",
+   "company": "USS Designers Software Solutions",
+   "title": "Software Developer",
+   "url": "https://in.indeed.com/viewjob?jk=c6cf8aac2a035ee9",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:00:54.910Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:00:54.910Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-12-01T04:23:43.377Z"
+  },
+  "https://www.linkedin.com/jobs/view/4493428208": {
+   "key": "https://www.linkedin.com/jobs/view/4493428208",
+   "company": "Cloud88Inc",
+   "title": "Fullstack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4493428208/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:00:59.000Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:00:59.000Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-25T19:00:59.002Z"
+  },
+  "https://www.linkedin.com/jobs/view/4492600183": {
+   "key": "https://www.linkedin.com/jobs/view/4492600183",
+   "company": "ValGenesis",
+   "title": "Software Engineer, Fullstack",
+   "url": "https://www.linkedin.com/jobs/view/4492600183/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:01:01.007Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:01:01.007Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-25T19:01:01.011Z"
+  },
+  "https://in.talent.com/view?id=639810756376658214": {
+   "key": "https://in.talent.com/view?id=639810756376658214",
+   "company": "GK HR Consulting India Private Limited",
+   "title": "MERN Stack Developer – React JS & Node JS",
+   "url": "https://in.talent.com/view?id=639810756376658214",
+   "requisitionId": "",
+   "source": "talent",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:01:47.279Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:01:47.279Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: timeout"
+  },
+  "https://in.talent.com/view?id=639528686380777809": {
+   "key": "https://in.talent.com/view?id=639528686380777809",
+   "company": "Liquidity Services",
+   "title": "Native React Mobile APP Developer",
+   "url": "https://in.talent.com/view?id=639528686380777809",
+   "requisitionId": "",
+   "source": "talent",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:01:54.687Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:01:54.687Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page"
+  },
+  "https://in.talent.com/view?id=637592665258133312": {
+   "key": "https://in.talent.com/view?id=637592665258133312",
+   "company": "GK HR Consulting India Private Limited",
+   "title": "Full Stack Developer",
+   "url": "https://in.talent.com/view?id=637592665258133312",
+   "requisitionId": "",
+   "source": "talent",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:03:18.318Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:03:18.318Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: Protocol error (Page.navigate): Target closed",
+   "lastSeenAt": "2026-11-25T19:03:18.339Z"
+  },
+  "https://in.talent.com/view?id=641840754458037781": {
+   "key": "https://in.talent.com/view?id=641840754458037781",
+   "company": "Mactech Engineers Pvt Ltd",
+   "title": "Full Stack Developer",
+   "url": "https://in.talent.com/view?id=641840754458037781",
+   "requisitionId": "",
+   "source": "talent",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-25T19:03:21.474Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-25T19:03:21.474Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: Protocol error: Connection closed.",
+   "lastSeenAt": "2026-11-25T19:03:21.479Z"
+  },
+  "https://www.instahyre.com/#job/presolv360/ai-native-software-engineer": {
+   "key": "https://www.instahyre.com/#job/presolv360/ai-native-software-engineer",
+   "company": "Presolv360",
+   "title": "AI-Native Software Engineer",
+   "url": "https://www.instahyre.com/#job/presolv360/ai-native-software-engineer",
+   "requisitionId": "",
+   "source": "instahyre",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T09:09:10.132Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T09:09:10.132Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-26T09:09:10.139Z"
+  },
+  "https://www.linkedin.com/jobs/view/4493810087": {
+   "key": "https://www.linkedin.com/jobs/view/4493810087",
+   "company": "Real Time Applications Center - RTAC",
+   "title": "Flutter Application Developer",
+   "url": "https://www.linkedin.com/jobs/view/4493810087/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T09:09:11.607Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T09:09:11.607Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-26T09:09:11.611Z"
+  },
+  "https://www.naukri.com/job-listings-software-engineer-qualwebs-bengaluru-1-to-3-years-261126029496": {
+   "key": "https://www.naukri.com/job-listings-software-engineer-qualwebs-bengaluru-1-to-3-years-261126029496",
+   "company": "Qualwebs",
+   "title": "Software Engineer",
+   "url": "https://www.naukri.com/job-listings-software-engineer-qualwebs-bengaluru-1-to-3-years-261126029496",
+   "requisitionId": "",
+   "source": "naukri",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T09:09:29.280Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T09:09:29.280Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-26T09:09:29.284Z"
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Developer---Application-Development-Microsoft-P-4A_JR10007587": {
+   "key": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Developer---Application-Development-Microsoft-P-4A_JR10007587",
+   "company": "Genpact",
+   "title": "Developer - Application Development Microsoft P 4A",
+   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Developer---Application-Development-Microsoft-P-4A_JR10007587",
+   "requisitionId": "/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Developer---Application-Development-Microsoft-P-4A_JR10007587",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T09:16:26.043Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T09:16:26.043Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for genpact.wd108.myworkdayjobs.com until 2026-11-26T09:26:26.039Z (https://genpact.wd108.myworkdayjobs.com/wday/cxs/genpact/External_Careers/jobs)"
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Developer---Application-Development-Microsoft-P-4A_JR10028287": {
+   "key": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Developer---Application-Development-Microsoft-P-4A_JR10028287",
+   "company": "Genpact",
+   "title": "Developer - Application Development Microsoft P 4A",
+   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Developer---Application-Development-Microsoft-P-4A_JR10028287",
+   "requisitionId": "/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Developer---Application-Development-Microsoft-P-4A_JR10028287",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T09:16:27.325Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T09:16:27.325Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for genpact.wd108.myworkdayjobs.com until 2026-11-26T09:26:26.039Z (https://genpact.wd108.myworkdayjobs.com/wday/cxs/genpact/External_Careers/jobs)"
+  },
+  "https://lilly.wd115.myworkdayjobs.com/LLY/job/IN-Lilly-Hyderabad/Advisor-Software-Engineer_R-112889-1": {
+   "key": "https://lilly.wd115.myworkdayjobs.com/LLY/job/IN-Lilly-Hyderabad/Advisor-Software-Engineer_R-112889-1",
+   "company": "lilly",
+   "title": "Advisor Software Engineer",
+   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/IN-Lilly-Hyderabad/Advisor-Software-Engineer_R-112889-1",
+   "requisitionId": "/job/IN-Lilly-Hyderabad/Advisor-Software-Engineer_R-112889-1",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:45:01.081Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:45:01.081Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "network fetch failed (https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs)",
+   "lastSeenAt": "2026-11-26T13:45:14.114Z"
+  },
+  "https://lilly.wd115.myworkdayjobs.com/LLY/job/India-Bangalore/AI-Developer_R-113528": {
+   "key": "https://lilly.wd115.myworkdayjobs.com/LLY/job/India-Bangalore/AI-Developer_R-113528",
+   "company": "lilly",
+   "title": "AI Developer",
+   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/India-Bangalore/AI-Developer_R-113528",
+   "requisitionId": "/job/India-Bangalore/AI-Developer_R-113528",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:45:04.098Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:45:04.098Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "network fetch failed (https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs)",
+   "lastSeenAt": "2026-11-28T05:20:06.873Z"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-250953": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-250953",
+   "company": "amgen",
+   "title": "Specialist Software Engineer",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-250953",
+   "requisitionId": "/job/India---Hyderabad/Specialist-Software-Engineer_R-250953",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.334Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.334Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)",
+   "lastSeenAt": "2026-11-26T13:46:53.431Z"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251194": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251194",
+   "company": "amgen",
+   "title": "Software Engineer, Full Stack — Decision Intelligence",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251194",
+   "requisitionId": "/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251194",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.343Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.343Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)",
+   "lastSeenAt": "2026-11-26T13:46:56.924Z"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-IS-Engineer_R-253365": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-IS-Engineer_R-253365",
+   "company": "amgen",
+   "title": "Specialist IS Engineer",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-IS-Engineer_R-253365",
+   "requisitionId": "/job/India---Hyderabad/Specialist-IS-Engineer_R-253365",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.351Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.351Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-Front-End-Developer---Commercialization-Technology_R-253531": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-Front-End-Developer---Commercialization-Technology_R-253531",
+   "company": "amgen",
+   "title": "Associate Front End Developer , Commercialization Technology",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-Front-End-Developer---Commercialization-Technology_R-253531",
+   "requisitionId": "/job/India---Hyderabad/Associate-Front-End-Developer---Commercialization-Technology_R-253531",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.355Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.355Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)",
+   "lastSeenAt": "2026-11-26T13:46:58.922Z"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256204": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256204",
+   "company": "amgen",
+   "title": "Associate IS Engineer",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256204",
+   "requisitionId": "/job/India---Hyderabad/Associate-IS-Engineer_R-256204",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.362Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.362Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256207": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256207",
+   "company": "amgen",
+   "title": "Associate IS Engineer",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256207",
+   "requisitionId": "/job/India---Hyderabad/Associate-IS-Engineer_R-256207",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.366Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.366Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256210": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256210",
+   "company": "amgen",
+   "title": "Associate IS Engineer",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256210",
+   "requisitionId": "/job/India---Hyderabad/Associate-IS-Engineer_R-256210",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.369Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.369Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-229016": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-229016",
+   "company": "amgen",
+   "title": "Associate IS Engineer",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-229016",
+   "requisitionId": "/job/India---Hyderabad/Associate-IS-Engineer_R-229016",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.372Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.372Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251195": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251195",
+   "company": "amgen",
+   "title": "Software Engineer, Full Stack — Decision Intelligence",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251195",
+   "requisitionId": "/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251195",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.375Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.375Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer--Full-Stack---AI-Studio_R-252234": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer--Full-Stack---AI-Studio_R-252234",
+   "company": "amgen",
+   "title": "Specialist Software Engineer (Full Stack)",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer--Full-Stack---AI-Studio_R-252234",
+   "requisitionId": "/job/India---Hyderabad/Specialist-Software-Engineer--Full-Stack---AI-Studio_R-252234",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.380Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.380Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Lab-Automation-Software-Engineer_R-240646": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Lab-Automation-Software-Engineer_R-240646",
+   "company": "amgen",
+   "title": "Full Stack Engineer (Dot Net AND Python)",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Lab-Automation-Software-Engineer_R-240646",
+   "requisitionId": "/job/India---Hyderabad/Lab-Automation-Software-Engineer_R-240646",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.384Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.384Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)",
+   "lastSeenAt": "2026-11-26T13:47:00.922Z"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Fullstack-Developer_R-246940": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Fullstack-Developer_R-246940",
+   "company": "amgen",
+   "title": "Fullstack Developer",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Fullstack-Developer_R-246940",
+   "requisitionId": "/job/India---Hyderabad/Fullstack-Developer_R-246940",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.389Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.389Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)",
+   "lastSeenAt": "2026-11-26T13:47:02.921Z"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer---Lab-Automation_R-261503-1": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer---Lab-Automation_R-261503-1",
+   "company": "amgen",
+   "title": "Software Engineer - Lab Automation",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer---Lab-Automation_R-261503-1",
+   "requisitionId": "/job/India---Hyderabad/Software-Engineer---Lab-Automation_R-261503-1",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:52.393Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:52.393Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)",
+   "lastSeenAt": "2026-11-26T13:47:04.923Z"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-256192": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-256192",
+   "company": "amgen",
+   "title": "Specialist Software Engineer",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-256192",
+   "requisitionId": "/job/India---Hyderabad/Specialist-Software-Engineer_R-256192",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:54.432Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:54.432Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-250942": {
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-250942",
+   "company": "amgen",
+   "title": "Specialist Software Engineer",
+   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-250942",
+   "requisitionId": "/job/India---Hyderabad/Specialist-Software-Engineer_R-250942",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-26T13:46:55.763Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-26T13:46:55.763Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Heredia/Front-End---React-Native-Developer_14957322": {
+   "key": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Heredia/Front-End---React-Native-Developer_14957322",
+   "company": "Accenture",
+   "title": "Front-End & React Native Developer",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Heredia/Front-End---React-Native-Developer_14957322",
+   "requisitionId": "/job/Heredia/Front-End---React-Native-Developer_14957322",
+   "source": "google",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-27T03:59:14.494Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-27T03:59:14.494Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for accenture.wd103.myworkdayjobs.com until 2026-11-27T04:09:14.492Z (https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs)",
+   "lastSeenAt": "2026-12-02T07:31:47.770Z"
+  },
+  "https://www.linkedin.com/jobs/view/4495023937": {
+   "key": "https://www.linkedin.com/jobs/view/4495023937",
+   "company": "INSTASUPPLY Inc.",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4495023937/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-27T08:49:26.524Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-27T08:49:26.524Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-27T08:49:26.529Z"
+  },
+  "https://pg.wd5.myworkdayjobs.com/1000/job/Full-Stack-Developer-Software-Engineer_R000162157": {
+   "key": "https://pg.wd5.myworkdayjobs.com/1000/job/Full-Stack-Developer-Software-Engineer_R000162157",
+   "company": "pg",
+   "title": "Full Stack Developer Software Engineer - P&G home page logo",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/Full-Stack-Developer-Software-Engineer_R000162157",
+   "requisitionId": "/job/Full-Stack-Developer-Software-Engineer_R000162157",
+   "source": "google",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-27T08:51:05.591Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-27T08:51:05.591Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for pg.wd5.myworkdayjobs.com until 2026-11-27T09:01:05.590Z (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)",
+   "lastSeenAt": "2026-12-02T15:08:10.440Z"
+  },
+  "https://www.linkedin.com/jobs/view/4493891299": {
+   "key": "https://www.linkedin.com/jobs/view/4493891299",
+   "company": "Primetrace",
+   "title": "Android - SDE 2",
+   "url": "https://www.linkedin.com/jobs/view/4493891299/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-27T14:19:24.472Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-27T14:19:24.472Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-27T14:19:24.476Z"
+  },
+  "https://www.linkedin.com/jobs/view/4495577842": {
+   "key": "https://www.linkedin.com/jobs/view/4495577842",
+   "company": "Luxoft",
+   "title": "Javascript Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4495577842/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-27T14:19:55.264Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-27T14:19:55.264Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-11-27T14:19:55.269Z"
+  },
+  "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Kolkata-AC---Bangalore---RMZ-Hebbal/Managed-Services---AI-Solution-Developer_762478WD-2": {
+   "key": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Kolkata-AC---Bangalore---RMZ-Hebbal/Managed-Services---AI-Solution-Developer_762478WD-2",
+   "company": "Pwc",
+   "title": "Managed Services - AI Solution Developer",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Kolkata-AC---Bangalore---RMZ-Hebbal/Managed-Services---AI-Solution-Developer_762478WD-2",
+   "requisitionId": "/job/Kolkata-AC---Bangalore---RMZ-Hebbal/Managed-Services---AI-Solution-Developer_762478WD-2",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-27T15:29:25.603Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-27T15:29:25.603Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "network The operation was aborted due to timeout (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs)"
+  },
+  "https://jobs.smartrecruiters.com/nielseniq/744000163233015": {
+   "key": "https://jobs.smartrecruiters.com/nielseniq/744000163233015",
+   "company": "NielsenIQ",
+   "title": "AI Engineer",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163233015",
+   "requisitionId": "744000163233015",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-27T15:39:50.439Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-27T15:39:50.439Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "network The operation was aborted due to timeout (https://api.smartrecruiters.com/v1/companies/NielsenIQ/postings/744000163233015)"
+  },
+  "https://www.instahyre.com/#job/truemeds-india/sde-1-react-native-developer": {
+   "key": "https://www.instahyre.com/#job/truemeds-india/sde-1-react-native-developer",
+   "company": "Truemeds India",
+   "title": "SDE 1 (React Native Developer)",
+   "url": "https://www.instahyre.com/#job/truemeds-india/sde-1-react-native-developer",
+   "requisitionId": "",
+   "source": "instahyre",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-28T11:58:59.432Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-28T11:58:59.432Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page"
+  },
+  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Software-Engineering-PMTS--Full-Stack-_JR368588-1": {
+   "key": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
+   "company": "Salesforce",
+   "title": "Software Engineering PMTS (Full Stack) - Myworkdayjobs.com",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
+   "requisitionId": "/job/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
+   "source": "google",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-28T11:59:59.013Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-28T11:59:59.013Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for salesforce.wd12.myworkdayjobs.com until 2026-11-28T12:09:59.012Z (https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs)",
+   "lastSeenAt": "2026-12-02T15:08:13.877Z"
+  },
+  "https://in.indeed.com/viewjob?jk=80110e5e634d53e3": {
+   "key": "https://in.indeed.com/viewjob?jk=80110e5e634d53e3",
+   "company": "Shimbi Labs",
+   "title": "Mobile Engineer",
+   "url": "https://in.indeed.com/viewjob?jk=80110e5e634d53e3",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:28:43.792Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:28:43.792Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-12-02T15:06:27.294Z"
+  },
+  "https://www.foundit.in/job/69987414": {
+   "key": "https://www.foundit.in/job/69987414",
+   "company": "IBM",
+   "title": "Application Developer-Mobile",
+   "url": "https://www.foundit.in/job/69987414",
+   "requisitionId": "",
+   "source": "foundit",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:28:47.065Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:28:47.065Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: verification page (\"Access Denied\")",
+   "lastSeenAt": "2026-11-29T03:41:57.422Z"
+  },
+  "https://www.foundit.in/job/69977858": {
+   "key": "https://www.foundit.in/job/69977858",
+   "company": "innovapptive inc",
+   "title": "SDE II",
+   "url": "https://www.foundit.in/job/69977858",
+   "requisitionId": "",
+   "source": "foundit",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:28:47.073Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:28:47.073Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: host paused earlier this run — verification page (\"Access Denied\")",
+   "lastSeenAt": "2026-11-29T03:41:22.410Z"
+  },
+  "https://www.foundit.in/job/69982998": {
+   "key": "https://www.foundit.in/job/69982998",
+   "company": "robotech vd",
+   "title": "Full Stack Application Developer",
+   "url": "https://www.foundit.in/job/69982998",
+   "requisitionId": "",
+   "source": "foundit",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:29:09.615Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:29:09.615Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: verification page (\"Access Denied\")",
+   "lastSeenAt": "2026-11-29T03:41:57.449Z"
+  },
+  "https://www.foundit.in/job/69970529": {
+   "key": "https://www.foundit.in/job/69970529",
+   "company": "cloud88inc",
+   "title": "Fullstack Developer",
+   "url": "https://www.foundit.in/job/69970529",
+   "requisitionId": "",
+   "source": "foundit",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:29:25.747Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:29:25.747Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: verification page (\"Access Denied\")",
+   "lastSeenAt": "2026-11-29T03:41:57.434Z"
+  },
+  "https://www.foundit.in/job/69982948": {
+   "key": "https://www.foundit.in/job/69982948",
+   "company": "Zepto",
+   "title": "Mobile Application Developer",
+   "url": "https://www.foundit.in/job/69982948",
+   "requisitionId": "",
+   "source": "foundit",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:41:39.117Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:41:39.117Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: verification page (\"Access Denied\")",
+   "lastSeenAt": "2026-11-29T03:41:39.123Z"
+  },
+  "https://www.foundit.in/job/69984916": {
+   "key": "https://www.foundit.in/job/69984916",
+   "company": "iriss, inc.",
+   "title": "Mobile Application Developer",
+   "url": "https://www.foundit.in/job/69984916",
+   "requisitionId": "",
+   "source": "foundit",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:41:42.478Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:41:42.478Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: verification page (\"Access Denied\")",
+   "lastSeenAt": "2026-11-29T03:41:42.481Z"
+  },
+  "https://in.indeed.com/viewjob?jk=e96db8c12404c34c": {
+   "key": "https://in.indeed.com/viewjob?jk=e96db8c12404c34c",
+   "company": "Customertimes",
+   "title": "JR-232836 Full stack Developer",
+   "url": "https://in.indeed.com/viewjob?jk=e96db8c12404c34c",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:41:57.437Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:41:57.437Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: Protocol error: Connection closed.",
+   "lastSeenAt": "2026-11-29T03:41:57.441Z"
+  },
+  "https://in.indeed.com/viewjob?jk=940e814226054e06": {
+   "key": "https://in.indeed.com/viewjob?jk=940e814226054e06",
+   "company": "Increasingly",
+   "title": "Java Full Stack Developer",
+   "url": "https://in.indeed.com/viewjob?jk=940e814226054e06",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:41:59.424Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:41:59.424Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: Protocol error: Connection closed.",
+   "lastSeenAt": "2026-11-29T03:41:59.430Z"
+  },
+  "https://in.indeed.com/viewjob?jk=5e8397aa56e07732": {
+   "key": "https://in.indeed.com/viewjob?jk=5e8397aa56e07732",
+   "company": "CGI",
+   "title": "Fullstack Java + Python 3",
+   "url": "https://in.indeed.com/viewjob?jk=5e8397aa56e07732",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:42:01.423Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:42:01.423Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: Protocol error: Connection closed.",
+   "lastSeenAt": "2026-11-29T03:42:01.428Z"
+  },
+  "https://www.foundit.in/job/69965480": {
+   "key": "https://www.foundit.in/job/69965480",
+   "company": "HuntingCube",
+   "title": "Frontend Engineer",
+   "url": "https://www.foundit.in/job/69965480",
+   "requisitionId": "",
+   "source": "foundit",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:42:01.432Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:42:01.432Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: host paused earlier this run — verification page (\"Access Denied\")",
+   "lastSeenAt": "2026-11-29T03:42:01.434Z"
+  },
+  "https://in.indeed.com/viewjob?jk=5918a93088363817": {
+   "key": "https://in.indeed.com/viewjob?jk=5918a93088363817",
+   "company": "UST",
+   "title": "Associate III - Product Engineering",
+   "url": "https://in.indeed.com/viewjob?jk=5918a93088363817",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:42:03.424Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:42:03.424Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: Protocol error: Connection closed.",
+   "lastSeenAt": "2026-11-29T03:42:03.429Z"
+  },
+  "https://in.indeed.com/viewjob?jk=12617e29e2467dbb": {
+   "key": "https://in.indeed.com/viewjob?jk=12617e29e2467dbb",
+   "company": "JOEL FERNANDEZ",
+   "title": "Python + Full-Stack (REACTJS) Developer)",
+   "url": "https://in.indeed.com/viewjob?jk=12617e29e2467dbb",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:43:18.122Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:43:18.122Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: Protocol error: Connection closed."
+  },
+  "https://in.indeed.com/viewjob?jk=7ed734147496e4ef": {
+   "key": "https://in.indeed.com/viewjob?jk=7ed734147496e4ef",
+   "company": "iROHUB INFOTECH PVT. LTD.",
+   "title": "MERN Stack Mentor Cum Developer",
+   "url": "https://in.indeed.com/viewjob?jk=7ed734147496e4ef",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:43:18.449Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:43:18.449Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: Protocol error: Connection closed.",
+   "lastSeenAt": "2026-11-29T03:43:18.470Z"
+  },
+  "https://in.indeed.com/viewjob?jk=0eccf9db29932dbb": {
+   "key": "https://in.indeed.com/viewjob?jk=0eccf9db29932dbb",
+   "company": "PDI Technologies, Inc.",
+   "title": "Test Automation Engineer Hybrid — Full-time Chennai",
+   "url": "https://in.indeed.com/viewjob?jk=0eccf9db29932dbb",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-11-29T03:43:18.498Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-11-29T03:43:18.498Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: Protocol error: Connection closed.",
+   "lastSeenAt": "2026-11-29T03:43:18.515Z"
+  },
+  "https://www.instahyre.com/#job/oolka/sse-react-native-ios": {
+   "key": "https://www.instahyre.com/#job/oolka/sse-react-native-ios",
+   "company": "Oolka",
+   "title": "SSE React Native + iOS",
+   "url": "https://www.instahyre.com/#job/oolka/sse-react-native-ios",
+   "requisitionId": "",
+   "source": "instahyre",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T04:21:42.606Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T04:21:42.606Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-12-01T13:00:56.688Z"
+  },
+  "https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers/job/Bangalore-Karnataka-India/Full-Stack-Modernization-Engineer--Java--Spring-Boot---React-_R-71281": {
+   "key": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers/job/Bangalore-Karnataka-India/Full-Stack-Modernization-Engineer--Java--Spring-Boot---React-_R-71281",
+   "company": "kyndryl",
+   "title": "Full Stack Modernization Engineer (Java, Spring Boot & React)",
+   "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers/job/Bangalore-Karnataka-India/Full-Stack-Modernization-Engineer--Java--Spring-Boot---React-_R-71281",
+   "requisitionId": "/job/Bangalore-Karnataka-India/Full-Stack-Modernization-Engineer--Java--Spring-Boot---React-_R-71281",
+   "source": "google",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T04:22:30.986Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T04:22:30.986Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for kyndryl.wd5.myworkdayjobs.com until 2026-12-01T04:32:30.980Z (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs)",
+   "lastSeenAt": "2026-12-02T15:07:25.450Z"
+  },
+  "https://in.indeed.com/viewjob?jk=dce88c9556dc46bc": {
+   "key": "https://in.indeed.com/viewjob?jk=dce88c9556dc46bc",
+   "company": "Sage",
+   "title": "Software Engineer",
+   "url": "https://in.indeed.com/viewjob?jk=dce88c9556dc46bc",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T04:24:12.613Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T04:24:12.613Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-12-01T04:24:12.620Z"
+  },
+  "https://in.indeed.com/viewjob?jk=d959038361fbc054": {
+   "key": "https://in.indeed.com/viewjob?jk=d959038361fbc054",
+   "company": "PSK Technology",
+   "title": "Mobile Application Developer",
+   "url": "https://in.indeed.com/viewjob?jk=d959038361fbc054",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T04:25:33.627Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T04:25:33.627Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "insufficient evidence: card inconclusive: score 50 on listing card — need the full description"
+  },
+  "https://www.linkedin.com/jobs/view/4495015872": {
+   "key": "https://www.linkedin.com/jobs/view/4495015872",
+   "company": "Randstad Global Capability Center",
+   "title": "Hubspot Frontend Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4495015872/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T13:02:34.049Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T13:02:34.049Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-12-01T19:35:04.352Z"
+  },
+  "https://www.linkedin.com/jobs/view/4494839411": {
+   "key": "https://www.linkedin.com/jobs/view/4494839411",
+   "company": "EB1A Experts",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494839411/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T13:03:05.603Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T13:03:05.603Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-12-01T19:35:53.876Z"
+  },
+  "https://www.foundit.in/job/69990358": {
+   "key": "https://www.foundit.in/job/69990358",
+   "company": "Recro",
+   "title": "Javascript Developer",
+   "url": "https://www.foundit.in/job/69990358",
+   "requisitionId": "",
+   "source": "foundit",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T19:34:38.316Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T19:34:38.316Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: host paused earlier this run — verification page (\"Access Denied\")",
+   "lastSeenAt": "2026-12-01T19:34:38.320Z"
+  },
+  "https://in.indeed.com/viewjob?jk=16a044b40f0c3c27": {
+   "key": "https://in.indeed.com/viewjob?jk=16a044b40f0c3c27",
+   "company": "Auron services",
+   "title": "Ext js developer",
+   "url": "https://in.indeed.com/viewjob?jk=16a044b40f0c3c27",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T19:35:27.916Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T19:35:27.916Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-12-01T19:35:27.922Z"
+  },
+  "https://in.indeed.com/viewjob?jk=32f966da0f997790": {
+   "key": "https://in.indeed.com/viewjob?jk=32f966da0f997790",
+   "company": "Careway Health",
+   "title": "Software Engineer (Remote)",
+   "url": "https://in.indeed.com/viewjob?jk=32f966da0f997790",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T19:36:53.551Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T19:36:53.551Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: verification page (\"Just a moment...\")",
+   "lastSeenAt": "2026-12-01T19:36:53.556Z"
+  },
+  "https://in.indeed.com/viewjob?jk=c3087ed039d0586e": {
+   "key": "https://in.indeed.com/viewjob?jk=c3087ed039d0586e",
+   "company": "Citi",
+   "title": "Full Stack and Generative AI Engineer - Vice President",
+   "url": "https://in.indeed.com/viewjob?jk=c3087ed039d0586e",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T19:38:34.638Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T19:38:34.638Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: host paused earlier this run — verification page (\"Just a moment...\")",
+   "lastSeenAt": "2026-12-01T19:38:34.640Z"
+  },
+  "https://in.indeed.com/viewjob?jk=24ed4090dbc1b329": {
+   "key": "https://in.indeed.com/viewjob?jk=24ed4090dbc1b329",
+   "company": "Deutsche Bank",
+   "title": "Full Stack Engineer, AVP",
+   "url": "https://in.indeed.com/viewjob?jk=24ed4090dbc1b329",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-01T19:38:42.036Z",
+   "lastAttemptAt": null,
+   "failureClassification": "blocked",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-01T19:38:42.036Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: host paused earlier this run — verification page (\"Just a moment...\")",
+   "lastSeenAt": "2026-12-01T19:38:42.040Z"
+  },
+  "https://www.linkedin.com/jobs/view/4497287483": {
+   "key": "https://www.linkedin.com/jobs/view/4497287483",
+   "company": "VySystems",
+   "title": "Java Full stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4497287483/",
+   "requisitionId": "",
+   "source": "linkedin",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T07:31:36.244Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T07:31:36.244Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-12-02T07:31:36.246Z"
+  },
+  "https://in.indeed.com/viewjob?jk=eefa69d0cd994645": {
+   "key": "https://in.indeed.com/viewjob?jk=eefa69d0cd994645",
+   "company": "PICAPITAL SERVICES PVT LTD",
+   "title": "Web developer",
+   "url": "https://in.indeed.com/viewjob?jk=eefa69d0cd994645",
+   "requisitionId": "",
+   "source": "indeed",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:19:45.169Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:19:45.169Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "full description not read: description not found on page",
+   "lastSeenAt": "2026-12-02T15:19:45.175Z"
+  },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Invest---Trade-Enablement-India-Team_179075": {
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Invest---Trade-Enablement-India-Team_179075",
+   "company": "Vanguard",
+   "title": "Application Engineer - II",
+   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Invest---Trade-Enablement-India-Team_179075",
+   "requisitionId": "/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Invest---Trade-Enablement-India-Team_179075",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:22:01.411Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:22:01.411Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II_178295": {
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II_178295",
+   "company": "Vanguard",
+   "title": "Application Engineer - II",
+   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II_178295",
+   "requisitionId": "/job/Hyderabad-India/Application-Engineer---II_178295",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:22:01.421Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:22:01.421Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II--Java--AWS--Angular-React-_181656": {
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II--Java--AWS--Angular-React-_181656",
+   "company": "Vanguard",
+   "title": "Application Engineer - II (Java, AWS, Angular/React)",
+   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II--Java--AWS--Angular-React-_181656",
+   "requisitionId": "/job/Hyderabad-India/Application-Engineer---II--Java--AWS--Angular-React-_181656",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:22:01.426Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:22:01.426Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III_177969": {
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III_177969",
+   "company": "Vanguard",
+   "title": "Application Engineer - III",
+   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III_177969",
+   "requisitionId": "/job/Hyderabad-India/Application-Engineer---III_177969",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:22:01.431Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:22:01.431Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III_180492": {
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III_180492",
+   "company": "Vanguard",
+   "title": "Application Engineer - III",
+   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III_180492",
+   "requisitionId": "/job/Hyderabad-India/Application-Engineer---III_180492",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:22:01.438Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:22:01.438Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---Fund-Treasury-Banking-Services_179113": {
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---Fund-Treasury-Banking-Services_179113",
+   "company": "Vanguard",
+   "title": "Application Engineer - Fund Treasury/Banking Services",
+   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---Fund-Treasury-Banking-Services_179113",
+   "requisitionId": "/job/Hyderabad-India/Application-Engineer---Fund-Treasury-Banking-Services_179113",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:22:01.441Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:22:01.441Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Core---Tax-Form-and-Delivery_179077": {
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Core---Tax-Form-and-Delivery_179077",
+   "company": "Vanguard",
+   "title": "Application Engineer - II",
+   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Core---Tax-Form-and-Delivery_179077",
+   "requisitionId": "/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Core---Tax-Form-and-Delivery_179077",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:22:02.737Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:22:02.737Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III-PI-Tech-Invest---Gifting_179088": {
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III-PI-Tech-Invest---Gifting_179088",
+   "company": "Vanguard",
+   "title": "Application Engineer - III (Java, React, AWS)",
+   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III-PI-Tech-Invest---Gifting_179088",
+   "requisitionId": "/job/Hyderabad-India/Application-Engineer---III-PI-Tech-Invest---Gifting_179088",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:22:04.095Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:22:04.095Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449358": {
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449358",
+   "company": "db",
+   "title": "Full Stack Developer, AS",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449358",
+   "requisitionId": "/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449358",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:28:11.559Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:28:11.559Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Full-Stack--AVP_R0459887": {
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Full-Stack--AVP_R0459887",
+   "company": "db",
+   "title": "Full Stack, AVP",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Full-Stack--AVP_R0459887",
+   "requisitionId": "/job/Bangalore-Velankani-ISC/Full-Stack--AVP_R0459887",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:28:11.566Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:28:11.566Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Margarpatta/GCP-Data---AI-Engineer--AS_R0435301": {
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Margarpatta/GCP-Data---AI-Engineer--AS_R0435301",
+   "company": "db",
+   "title": "Full stack Engineer, AS",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Margarpatta/GCP-Data---AI-Engineer--AS_R0435301",
+   "requisitionId": "/job/Pune---Margarpatta/GCP-Data---AI-Engineer--AS_R0435301",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:28:11.573Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:28:11.573Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Trade-Management-UI-Engineer---FIC-Shared-Services--AVP_R0455147": {
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Trade-Management-UI-Engineer---FIC-Shared-Services--AVP_R0455147",
+   "company": "db",
+   "title": "Trade Management UI Engineer – FIC Shared Services, AVP",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Trade-Management-UI-Engineer---FIC-Shared-Services--AVP_R0455147",
+   "requisitionId": "/job/Pune---Business-Bay/Trade-Management-UI-Engineer---FIC-Shared-Services--AVP_R0455147",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:28:11.581Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:28:11.581Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457571": {
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457571",
+   "company": "db",
+   "title": "Full Stack Engineer, AVP",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457571",
+   "requisitionId": "/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457571",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:28:11.588Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:28:11.588Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457549": {
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457549",
+   "company": "db",
+   "title": "Full Stack Engineer, AVP",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457549",
+   "requisitionId": "/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457549",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:28:11.594Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:28:11.594Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/XMLNAME--BigData-Hadoop-Scala-Engineer--AVP_R0424309": {
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/XMLNAME--BigData-Hadoop-Scala-Engineer--AVP_R0424309",
+   "company": "db",
+   "title": " BigData-Hadoop/Scala Engineer, AVP",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/XMLNAME--BigData-Hadoop-Scala-Engineer--AVP_R0424309",
+   "requisitionId": "/job/Pune---Business-Bay/XMLNAME--BigData-Hadoop-Scala-Engineer--AVP_R0424309",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:28:11.599Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:28:11.599Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/VP-Software-Engineer--FIC-Sales-Technology_R0449333": {
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/VP-Software-Engineer--FIC-Sales-Technology_R0449333",
+   "company": "db",
+   "title": "VP Software Engineer, FIC Sales Technology",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/VP-Software-Engineer--FIC-Sales-Technology_R0449333",
+   "requisitionId": "/job/do-not-use-Bangalore-Velankani-Tech-Park/VP-Software-Engineer--FIC-Sales-Technology_R0449333",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:28:12.754Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:28:12.754Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449356": {
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449356",
+   "company": "db",
+   "title": "Full Stack Developer, AS",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449356",
+   "requisitionId": "/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449356",
+   "source": "careers",
+   "applyUrl": "",
+   "firstDiscoveredAt": "2026-12-02T15:28:14.014Z",
+   "lastAttemptAt": null,
+   "failureClassification": "transient",
+   "retryCount": 0,
+   "nextRetryAt": "2026-12-02T15:28:14.014Z",
+   "state": "NEEDS_VERIFICATION",
+   "lastError": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
   }
  },
  "events": [
@@ -7974,6 +9552,576 @@
    "at": "2026-11-23T16:06:21.121Z",
    "key": "https://in.indeed.com/viewjob?jk=59c0ed780762a87c",
    "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-23T16:16:24.754Z",
+   "key": "https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Quality-System-Engineer_R-101946",
+   "reason": "circuit open for omnissa.wd501.myworkdayjobs.com until 2026-11-23T16:26:24.751Z (https://omnissa.wd501.myworkdayjobs.com/wday/cxs/omnissa/Omnissa_External_Career_Site/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-24T03:23:27.908Z",
+   "key": "https://pg.wd5.myworkdayjobs.com/1000/job/HYDERABAD-OFFICE-APAC-PSC-GDOP/Full-Stack-Developer-Software-Engineer_R000162157",
+   "reason": "circuit open for pg.wd5.myworkdayjobs.com until 2026-11-24T03:33:27.906Z (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-24T09:22:18.516Z",
+   "key": "https://www.naukri.com/job-listings-fullstack-developer-placenet-consultants-puducherry-chennai-3-to-6-years-241126019324",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T03:49:22.395Z",
+   "key": "https://www.naukri.com/job-listings-hcl-hiring-java-full-stack-developer-with-react-js-exp-hcltech-bangalore-rural-bengaluru-3-to-8-years-181126013771",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T03:57:15.430Z",
+   "key": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269380",
+   "reason": "circuit open for veralto.wd1.myworkdayjobs.com until 2026-11-25T04:07:15.426Z (https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/EskoJobs/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T03:57:16.756Z",
+   "key": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269378",
+   "reason": "circuit open for veralto.wd1.myworkdayjobs.com until 2026-11-25T04:07:15.426Z (https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/EskoJobs/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T03:57:18.084Z",
+   "key": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/Software-Engineer-Specialist---Full-Stack_R10269379",
+   "reason": "circuit open for veralto.wd1.myworkdayjobs.com until 2026-11-25T04:07:15.426Z (https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/EskoJobs/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:00:04.612Z",
+   "key": "https://www.linkedin.com/jobs/view/4493019174",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:00:06.557Z",
+   "key": "https://www.linkedin.com/jobs/view/4492394539",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:00:42.221Z",
+   "key": "https://www.linkedin.com/jobs/view/4494911862",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:00:43.830Z",
+   "key": "https://www.linkedin.com/jobs/view/4493763232",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:00:49.463Z",
+   "key": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Software-Engineer---II--Full-Stack-Engineer_R1608332",
+   "reason": "circuit open for bristolmyerssquibb.wd5.myworkdayjobs.com until 2026-11-25T19:10:49.461Z (https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:00:54.910Z",
+   "key": "https://in.indeed.com/viewjob?jk=c6cf8aac2a035ee9",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:00:59.000Z",
+   "key": "https://www.linkedin.com/jobs/view/4493428208",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:01:01.007Z",
+   "key": "https://www.linkedin.com/jobs/view/4492600183",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:01:47.279Z",
+   "key": "https://in.talent.com/view?id=639810756376658214",
+   "reason": "full description not read: timeout"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:01:54.687Z",
+   "key": "https://in.talent.com/view?id=639528686380777809",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:03:18.318Z",
+   "key": "https://in.talent.com/view?id=637592665258133312",
+   "reason": "full description not read: Protocol error (Page.navigate): Target closed"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-25T19:03:21.474Z",
+   "key": "https://in.talent.com/view?id=641840754458037781",
+   "reason": "full description not read: Protocol error: Connection closed."
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T09:09:10.132Z",
+   "key": "https://www.instahyre.com/#job/presolv360/ai-native-software-engineer",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T09:09:11.607Z",
+   "key": "https://www.linkedin.com/jobs/view/4493810087",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T09:09:29.280Z",
+   "key": "https://www.naukri.com/job-listings-software-engineer-qualwebs-bengaluru-1-to-3-years-261126029496",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T09:16:26.043Z",
+   "key": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Developer---Application-Development-Microsoft-P-4A_JR10007587",
+   "reason": "circuit open for genpact.wd108.myworkdayjobs.com until 2026-11-26T09:26:26.039Z (https://genpact.wd108.myworkdayjobs.com/wday/cxs/genpact/External_Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T09:16:27.325Z",
+   "key": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Developer---Application-Development-Microsoft-P-4A_JR10028287",
+   "reason": "circuit open for genpact.wd108.myworkdayjobs.com until 2026-11-26T09:26:26.039Z (https://genpact.wd108.myworkdayjobs.com/wday/cxs/genpact/External_Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:45:01.081Z",
+   "key": "https://lilly.wd115.myworkdayjobs.com/LLY/job/IN-Lilly-Hyderabad/Advisor-Software-Engineer_R-112889-1",
+   "reason": "network fetch failed (https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:45:04.098Z",
+   "key": "https://lilly.wd115.myworkdayjobs.com/LLY/job/India-Bangalore/AI-Developer_R-113528",
+   "reason": "network fetch failed (https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.334Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-250953",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.343Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251194",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.351Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-IS-Engineer_R-253365",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.355Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-Front-End-Developer---Commercialization-Technology_R-253531",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.362Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256204",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.366Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256207",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.369Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-256210",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.372Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Associate-IS-Engineer_R-229016",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.375Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer--Full-Stack---Decision-Intelligence_R-251195",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.380Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer--Full-Stack---AI-Studio_R-252234",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.384Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Lab-Automation-Software-Engineer_R-240646",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.389Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Fullstack-Developer_R-246940",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:52.393Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Software-Engineer---Lab-Automation_R-261503-1",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:54.432Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-256192",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-26T13:46:55.763Z",
+   "key": "https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Specialist-Software-Engineer_R-250942",
+   "reason": "circuit open for amgen.wd1.myworkdayjobs.com until 2026-11-26T13:56:52.330Z (https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-27T03:59:14.494Z",
+   "key": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Heredia/Front-End---React-Native-Developer_14957322",
+   "reason": "circuit open for accenture.wd103.myworkdayjobs.com until 2026-11-27T04:09:14.492Z (https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-27T08:49:26.524Z",
+   "key": "https://www.linkedin.com/jobs/view/4495023937",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-27T08:51:05.591Z",
+   "key": "https://pg.wd5.myworkdayjobs.com/1000/job/Full-Stack-Developer-Software-Engineer_R000162157",
+   "reason": "circuit open for pg.wd5.myworkdayjobs.com until 2026-11-27T09:01:05.590Z (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-27T14:19:24.472Z",
+   "key": "https://www.linkedin.com/jobs/view/4493891299",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-27T14:19:55.264Z",
+   "key": "https://www.linkedin.com/jobs/view/4495577842",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-27T15:29:25.603Z",
+   "key": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Kolkata-AC---Bangalore---RMZ-Hebbal/Managed-Services---AI-Solution-Developer_762478WD-2",
+   "reason": "network The operation was aborted due to timeout (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-27T15:39:50.439Z",
+   "key": "https://jobs.smartrecruiters.com/nielseniq/744000163233015",
+   "reason": "network The operation was aborted due to timeout (https://api.smartrecruiters.com/v1/companies/NielsenIQ/postings/744000163233015)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-28T11:58:59.432Z",
+   "key": "https://www.instahyre.com/#job/truemeds-india/sde-1-react-native-developer",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-28T11:59:59.013Z",
+   "key": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
+   "reason": "circuit open for salesforce.wd12.myworkdayjobs.com until 2026-11-28T12:09:59.012Z (https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:28:43.792Z",
+   "key": "https://in.indeed.com/viewjob?jk=80110e5e634d53e3",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:28:47.065Z",
+   "key": "https://www.foundit.in/job/69987414",
+   "reason": "full description not read: verification page (\"Access Denied\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:28:47.073Z",
+   "key": "https://www.foundit.in/job/69977858",
+   "reason": "full description not read: host paused earlier this run — verification page (\"Access Denied\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:29:09.615Z",
+   "key": "https://www.foundit.in/job/69982998",
+   "reason": "full description not read: verification page (\"Access Denied\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:29:25.747Z",
+   "key": "https://www.foundit.in/job/69970529",
+   "reason": "full description not read: verification page (\"Access Denied\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:41:39.117Z",
+   "key": "https://www.foundit.in/job/69982948",
+   "reason": "full description not read: verification page (\"Access Denied\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:41:42.478Z",
+   "key": "https://www.foundit.in/job/69984916",
+   "reason": "full description not read: verification page (\"Access Denied\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:41:57.437Z",
+   "key": "https://in.indeed.com/viewjob?jk=e96db8c12404c34c",
+   "reason": "full description not read: Protocol error: Connection closed."
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:41:59.424Z",
+   "key": "https://in.indeed.com/viewjob?jk=940e814226054e06",
+   "reason": "full description not read: Protocol error: Connection closed."
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:42:01.423Z",
+   "key": "https://in.indeed.com/viewjob?jk=5e8397aa56e07732",
+   "reason": "full description not read: Protocol error: Connection closed."
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:42:01.432Z",
+   "key": "https://www.foundit.in/job/69965480",
+   "reason": "full description not read: host paused earlier this run — verification page (\"Access Denied\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:42:03.424Z",
+   "key": "https://in.indeed.com/viewjob?jk=5918a93088363817",
+   "reason": "full description not read: Protocol error: Connection closed."
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:43:18.122Z",
+   "key": "https://in.indeed.com/viewjob?jk=12617e29e2467dbb",
+   "reason": "full description not read: Protocol error: Connection closed."
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:43:18.449Z",
+   "key": "https://in.indeed.com/viewjob?jk=7ed734147496e4ef",
+   "reason": "full description not read: Protocol error: Connection closed."
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-11-29T03:43:18.498Z",
+   "key": "https://in.indeed.com/viewjob?jk=0eccf9db29932dbb",
+   "reason": "full description not read: Protocol error: Connection closed."
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T04:21:42.606Z",
+   "key": "https://www.instahyre.com/#job/oolka/sse-react-native-ios",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T04:22:30.986Z",
+   "key": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers/job/Bangalore-Karnataka-India/Full-Stack-Modernization-Engineer--Java--Spring-Boot---React-_R-71281",
+   "reason": "circuit open for kyndryl.wd5.myworkdayjobs.com until 2026-12-01T04:32:30.980Z (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T04:24:12.613Z",
+   "key": "https://in.indeed.com/viewjob?jk=dce88c9556dc46bc",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T04:25:33.627Z",
+   "key": "https://in.indeed.com/viewjob?jk=d959038361fbc054",
+   "reason": "insufficient evidence: card inconclusive: score 50 on listing card — need the full description"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T13:02:34.049Z",
+   "key": "https://www.linkedin.com/jobs/view/4495015872",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T13:03:05.603Z",
+   "key": "https://www.linkedin.com/jobs/view/4494839411",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T19:34:38.316Z",
+   "key": "https://www.foundit.in/job/69990358",
+   "reason": "full description not read: host paused earlier this run — verification page (\"Access Denied\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T19:35:27.916Z",
+   "key": "https://in.indeed.com/viewjob?jk=16a044b40f0c3c27",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T19:36:53.551Z",
+   "key": "https://in.indeed.com/viewjob?jk=32f966da0f997790",
+   "reason": "full description not read: verification page (\"Just a moment...\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T19:38:34.638Z",
+   "key": "https://in.indeed.com/viewjob?jk=c3087ed039d0586e",
+   "reason": "full description not read: host paused earlier this run — verification page (\"Just a moment...\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-01T19:38:42.036Z",
+   "key": "https://in.indeed.com/viewjob?jk=24ed4090dbc1b329",
+   "reason": "full description not read: host paused earlier this run — verification page (\"Just a moment...\")"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T07:31:36.244Z",
+   "key": "https://www.linkedin.com/jobs/view/4497287483",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:19:45.169Z",
+   "key": "https://in.indeed.com/viewjob?jk=eefa69d0cd994645",
+   "reason": "full description not read: description not found on page"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:22:01.411Z",
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Invest---Trade-Enablement-India-Team_179075",
+   "reason": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:22:01.421Z",
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II_178295",
+   "reason": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:22:01.426Z",
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II--Java--AWS--Angular-React-_181656",
+   "reason": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:22:01.431Z",
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III_177969",
+   "reason": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:22:01.438Z",
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III_180492",
+   "reason": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:22:01.441Z",
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---Fund-Treasury-Banking-Services_179113",
+   "reason": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:22:02.737Z",
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Core---Tax-Form-and-Delivery_179077",
+   "reason": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:22:04.095Z",
+   "key": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III-PI-Tech-Invest---Gifting_179088",
+   "reason": "circuit open for vanguard.wd5.myworkdayjobs.com until 2026-12-02T15:32:01.406Z (https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:28:11.559Z",
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449358",
+   "reason": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:28:11.566Z",
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Full-Stack--AVP_R0459887",
+   "reason": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:28:11.573Z",
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Margarpatta/GCP-Data---AI-Engineer--AS_R0435301",
+   "reason": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:28:11.581Z",
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Trade-Management-UI-Engineer---FIC-Shared-Services--AVP_R0455147",
+   "reason": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:28:11.588Z",
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457571",
+   "reason": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:28:11.594Z",
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457549",
+   "reason": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:28:11.599Z",
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/XMLNAME--BigData-Hadoop-Scala-Engineer--AVP_R0424309",
+   "reason": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:28:12.754Z",
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/VP-Software-Engineer--FIC-Sales-Technology_R0449333",
+   "reason": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
+  },
+  {
+   "type": "enqueued",
+   "at": "2026-12-02T15:28:14.014Z",
+   "key": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Full-Stack-Developer--AS_R0449356",
+   "reason": "circuit open for db.wd3.myworkdayjobs.com until 2026-12-02T15:38:11.550Z (https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs)"
   }
  ]
 }

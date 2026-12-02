@@ -204,31 +204,69 @@ function createEnricher({
       try {
         page = await newPage();
         await page.goto(url, { waitUntil: 'domcontentloaded', timeout: browserTimeoutMs });
-        if (selector) await page.waitForSelector(selector, { timeout: Math.min(10_000, browserTimeoutMs) }).catch(() => {});
-        const got = await page.evaluate((sel) => {
+        // Background tabs hydrate late under parallel load (2026-11-28: Naukri JDs read as
+        // "description not found" or a <400-char fragment, so eligible jobs never passed the
+        // auto-apply gate). Wait for a substantial description, and re-read before giving up.
+        if (selector && page.waitForFunction) {
+          await page
+            .waitForFunction((sel) => Array.from(document.querySelectorAll(sel)).some((e) => (e.innerText || '').length >= 400), { timeout: Math.min(20_000, browserTimeoutMs) }, selector)
+            .catch(() => {});
+        }
+        const read = () => page.evaluate((sel) => {
           const title = document.title || '';
           const strip = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d.innerText || d.textContent || ''; };
+          // Collect JSON-LD and on-page text; keep the LONGEST (JSON-LD is sometimes a stub).
+          let best = null;
+          const consider = (text, via, datePosted = null) => {
+            if (text && (!best || text.length > best.text.length)) best = { title, text, via, datePosted: datePosted || best?.datePosted || null };
+            else if (best && datePosted && !best.datePosted) best.datePosted = datePosted;
+          };
           for (const s of document.querySelectorAll('script[type="application/ld+json"]')) {
             try {
               const data = JSON.parse(s.textContent);
               const items = [].concat(data, data['@graph'] || []).flat();
               const jp = items.find((x) => x && [].concat(x['@type']).includes('JobPosting'));
-              if (jp && jp.description) return { title, text: strip(jp.description), datePosted: jp.datePosted || null, via: 'json-ld' };
+              if (jp && jp.description) consider(strip(jp.description), 'json-ld', jp.datePosted || null);
             } catch { /* ignore */ }
           }
           if (sel) {
             const els = Array.from(document.querySelectorAll(sel)).filter((e) => (e.innerText || '').length > 150);
             els.sort((a, b) => b.innerText.length - a.innerText.length);
-            if (els[0]) return { title, text: els[0].innerText, via: 'selector' };
+            if (els[0]) consider(els[0].innerText, 'selector');
           }
+          // Wellfound keeps the location in the page header, not the description (2026-11-28:
+          // 19 jobs held as "location not verified"). Title: "<role> at <co> • <city> | Wellfound".
+          let pageLocation = '';
+          if (/(^|\.)wellfound\.com$/.test(location.hostname)) {
+            const leafValue = (label) => {
+              const leaf = Array.from(document.querySelectorAll('body *')).find((e) => e.children.length === 0 && (e.textContent || '').trim().toLowerCase() === label);
+              const v = leaf ? (leaf.parentElement?.innerText || '').replace(/\s+/g, ' ').trim().replace(new RegExp(`^${label}\\s*`, 'i'), '') : '';
+              return v.length > 0 && v.length < 120 ? v : '';
+            };
+            const fromTitle = (title.match(/ • (.+?) \| Wellfound\s*$/i) || [])[1] || '';
+            const policy = leafValue('remote work policy');
+            pageLocation = [fromTitle || leafValue('location'), /remote/i.test(policy) ? policy : ''].filter(Boolean).join(' • ');
+          }
+          if (best) best.location = pageLocation;
+          if (best && best.text.length >= 400) return best;
           // generic: the largest element whose class/id says "desc"
           const cands = Array.from(document.querySelectorAll('[class*="desc" i], [id*="desc" i]')).filter((e) => (e.innerText || '').length > 300 && (e.innerText || '').length < 30000);
           cands.sort((a, b) => b.innerText.length - a.innerText.length);
-          return { title, text: cands[0] ? cands[0].innerText : '', body: (document.body ? document.body.innerText : '').slice(0, 3000), via: 'generic' };
+          const generic = cands[0] ? cands[0].innerText : '';
+          if (best && best.text.length >= generic.length) return best;
+          return { title, text: generic, location: pageLocation, datePosted: best?.datePosted || null, body: (document.body ? document.body.innerText : '').slice(0, 3000), via: 'generic' };
         }, selector);
+        let got = await read();
+        for (let retry = 0; retry < 2 && (!got.text || got.text.length < 400); retry++) {
+          if (looksBlocked({ title: got.title, text: got.body || got.text || '' })) break;
+          await sleep(4000);
+          await page.bringToFront?.().catch(() => {});
+          const again = await read();
+          if ((again.text || '').length > (got.text || '').length) got = again;
+        }
         const blocked = looksBlocked({ title: got.title, text: got.body || got.text || '' });
         if (blocked && (!got.text || got.text.length < 200)) return { blocked };
-        return got.text && got.text.length >= 200 ? { text: got.text.slice(0, 12000), datePosted: got.datePosted, via: `browser-${got.via}` } : { error: 'description not found on page' };
+        return got.text && got.text.length >= 200 ? { text: got.text.slice(0, 12000), datePosted: got.datePosted, via: `browser-${got.via}`, ...(got.location ? { location: got.location } : {}) } : { error: 'description not found on page' };
       } finally {
         if (page) await page.close().catch(() => {});
       }
@@ -257,7 +295,7 @@ function createEnricher({
     if (useCache && !job.fresh && cache[key]?.text) {
       stats.cacheHits++;
       const c = cache[key];
-      return done({ ok: true, text: c.text, via: `cache(${c.via})`, cached: true, postedDaysAgo: daysSince(c.datePosted, now()) });
+      return done({ ok: true, text: c.text, via: `cache(${c.via})`, cached: true, postedDaysAgo: daysSince(c.datePosted, now()), ...(c.location ? { location: c.location } : {}) });
     }
     if (!url || !host) return done({ ok: false, error: 'no URL' });
     if (blockedHosts.has(hostKey(host))) return done({ ok: false, blocked: `host paused earlier this run — ${blockedHosts.get(hostKey(host))}` });
@@ -276,12 +314,12 @@ function createEnricher({
       if (last.blocked && how === 'browser') break;
     }
     if (last.text) {
-      const entry = { text: last.text, via: last.via, datePosted: last.datePosted || null, at: now() };
+      const entry = { text: last.text, via: last.via, datePosted: last.datePosted || null, at: now(), ...(last.location ? { location: last.location } : {}) };
       if (useCache) {
         cache[key] = entry;
         dirty = true;
       }
-      return done({ ok: true, text: last.text, via: last.via, postedDaysAgo: daysSince(last.datePosted, now()) });
+      return done({ ok: true, text: last.text, via: last.via, postedDaysAgo: daysSince(last.datePosted, now()), ...(last.location ? { location: last.location } : {}) });
     }
     if (last.blocked) {
       if (!blockedHosts.has(hostKey(host))) logger.warn(`[enrich] ${hostKey(host)} showed a verification page (${last.blocked}) — no further detail fetches for it this run; affected jobs are reported as "needs enrichment"`);

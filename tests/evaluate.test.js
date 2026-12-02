@@ -108,3 +108,12 @@ test('stackBalance flags descriptions where another stack dominates (flag only, 
   assert.equal(b.dominant, 'other');
   assert.equal(stackBalance('React Native, TypeScript, Node.js, Expo, Java a plus').dominant, 'ours');
 });
+
+test('rolePriority puts React Native first, then mobile, then the rest', () => {
+  const { rolePriority } = require('../src/core/evaluate');
+  assert.equal(rolePriority('React Native Developer'), 2);
+  assert.equal(rolePriority('SDE I Mobile Engineer React-Native'), 2);
+  assert.equal(rolePriority('Mobile Developer'), 1);
+  assert.equal(rolePriority('Full Stack Developer', 'Build apps in React Native and Node'), 1);
+  assert.equal(rolePriority('Full Stack Developer'), 0);
+});

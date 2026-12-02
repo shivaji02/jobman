@@ -121,7 +121,7 @@ test('LinkedIn: a broken search is retried once on a fresh tab; the portal does 
   assert.equal(state.attempt[broken], 2, 'retried exactly once');
   assert.ok(state.pagesOpened >= 2, 'fresh tab after the failure');
   assert.equal(res.searchFailures, undefined);
-  assert.equal(st.doneSearches.size, 8 * 6, 'every search completed'); // 6 LinkedIn roles × 8 cities
+  assert.equal(st.doneSearches.size, 9 * 6, 'every search completed'); // 6 LinkedIn roles × 9 cities
 });
 
 test('LinkedIn: a search that keeps failing is reported (bounded), not retried forever', async () => {
@@ -158,10 +158,10 @@ test('LinkedIn: a portal-level retry resumes after the last finished search (no 
   await assert.rejects(linkedin.run({ profile: { target_roles: ['React Native Developer'] }, dedup, dryRun: true, newPage: crashingNewPage, resume: st, fullScan: true }));
   const before = st.doneSearches.size;
   const reviewedBefore = st.results.reviewed;
-  assert.ok(before > 0 && before < 48);
+  assert.ok(before > 0 && before < 54);
   const gotosBefore = state.gotos.length;
   const res = await linkedin.run({ profile: { target_roles: ['React Native Developer'] }, dedup, dryRun: true, newPage: crashingNewPage, resume: st, fullScan: true });
-  assert.equal(state.gotos.length - gotosBefore, 48 - before, 'only the unfinished searches ran again');
+  assert.equal(state.gotos.length - gotosBefore, 54 - before, 'only the unfinished searches ran again');
   assert.equal(res, st.results, 'same results object continued');
   assert.ok(res.reviewed >= reviewedBefore);
   assert.ok(opened >= 2);
@@ -215,7 +215,7 @@ test('Foundit: detached frames are recovered on a fresh tab; the broken search i
   assert.equal(state.attempt[bad], 2);
   assert.ok(state.pagesOpened >= 2, 'reacquired a page');
   assert.equal(res.searchFailures, undefined);
-  assert.equal(st.doneSearches.size, 8 * 7); // 7 Foundit queries × 8 cities
+  assert.equal(st.doneSearches.size, 9 * 7); // 7 Foundit queries × 9 cities
   const errors = res.searchLog.filter((s) => /^error/.test(s.settled));
   assert.equal(errors.length, 1, 'failure is observable in the search log');
 });
@@ -224,7 +224,7 @@ test('Foundit: empty searches settle on "quiet" instead of a 15 s timeout, and t
   const { newPage } = fakeFounditBrowser((id) => (/kochi|coimbatore/.test(id) ? 'empty' : 'cards'));
   const res = await foundit.run({ dedup: tmpLog(), dryRun: true, newPage });
   const empties = res.searchLog.filter((s) => s.settled === 'quiet');
-  assert.equal(empties.length, 14); // 2 empty cities × 7 Foundit queries
+  assert.equal(empties.length, 14); // 2 empty cities × 7 Foundit queries (Vijayawada returns cards here)
   assert.ok(res.searchLog.every((s) => Number.isFinite(s.ms)));
 });
 
@@ -372,8 +372,8 @@ test('LinkedIn: a role that adds no new jobs in 2 consecutive cities is saturate
   // One card shared by every search: role 1 finds it new in Hyderabad then sees nothing new in
   // 2 more cities (3 searches); roles 2–6 see nothing new from their first city (2 each).
   assert.equal(a.state.gotos.length, 3 + 2 * 5);
-  assert.equal(r1.saturatedSearches.length, 48 - 13);
+  assert.equal(r1.saturatedSearches.length, 54 - 13);
   const b = fixed(mk());
   await linkedin.run({ profile: { target_roles: ['React Native Developer'] }, dedup: tmpLog(), dryRun: true, newPage: b.newPage, fullScan: true });
-  assert.equal(b.state.gotos.length, 48);
+  assert.equal(b.state.gotos.length, 54);
 });

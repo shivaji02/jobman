@@ -338,3 +338,15 @@ test('adaptive control lowers application workers under memory pressure', async 
   assert.ok(metrics.limits.apply < 3, `apply limit should drop, got ${metrics.limits.apply}`);
   assert.ok(metrics.controlLog.some((c) => /resource pressure/.test(c.msg)));
 });
+
+test('Semaphore serves higher-priority waiters first, FIFO within a priority', async () => {
+  const { Semaphore } = require('../src/core/concurrency');
+  const sem = new Semaphore(1);
+  const first = await sem.acquire();
+  const order = [];
+  const take = (name, p) => sem.acquire(p).then((rel) => { order.push(name); rel(); });
+  const all = [take('web-a', 0), take('rn', 2), take('web-b', 0), take('mobile', 1)];
+  first();
+  await Promise.all(all);
+  assert.deepEqual(order, ['rn', 'mobile', 'web-a', 'web-b']);
+});

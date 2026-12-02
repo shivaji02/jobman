@@ -28,6 +28,27 @@ program
   });
 
 program
+  .command('find')
+  .description('quick run: search the job boards, filter, and open a tab for each new match (React Native first); never applies')
+  .option('--portals <list>', 'comma-separated subset (default: every job board; skips the slow careers/Workday scan)')
+  .option('--max-tabs <n>', 'most tabs to open in one run (default 30)', (v) => parseInt(v, 10))
+  .option('--no-dashboard', 'plain log output instead of the live dashboard')
+  .action(async (opts) => {
+    const { runParallel } = require('./parallel');
+    const SLOW = new Set(['google', 'careers']);
+    const portals = opts.portals
+      ? opts.portals.split(',').map((p) => p.trim()).filter((p) => ALL_PORTALS.includes(p))
+      : ALL_PORTALS.filter((p) => !SLOW.has(p));
+    await runParallel({
+      openOnly: true,
+      portals,
+      dashboard: opts.dashboard,
+      reportSuffix: 'find',
+      ...(Number.isFinite(opts.maxTabs) ? { maxTabs: opts.maxTabs } : {}),
+    });
+  });
+
+program
   .command('parallel')
   .description('run every portal concurrently with a shared job store, live dashboard, checkpoints and graceful Ctrl+C')
   .option('--dry-run', 'do everything except submit; log what would happen', false)
@@ -237,7 +258,8 @@ program
     const { ADAPTERS } = require('./core/submit');
     const approved = approvalStore(opts).list({ status: 'approved' });
     if (!approved.length) return console.log('No approved jobs waiting. Approve with: npm run review');
-    const ready = approved.filter((j) => ADAPTERS[j.portal]);
+    const { rolePriority } = require('./core/evaluate');
+    const ready = approved.filter((j) => ADAPTERS[j.portal]).sort((a, b) => rolePriority(b.title) - rolePriority(a.title));
     const deferred = approved.length - ready.length;
     console.log(`${ready.length} approved application(s) ready for submission with 3 bounded workers.${deferred ? ` ${deferred} remain approved because their portal needs a direct-submit adapter or user action.` : ''}`);
     if (!ready.length) return;

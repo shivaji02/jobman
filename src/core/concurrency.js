@@ -32,10 +32,16 @@ class Semaphore {
     return this._limit;
   }
 
-  /** Resolves with a one-shot release function once a slot is free. */
-  acquire() {
+  /**
+   * Resolves with a one-shot release function once a slot is free. Higher `priority`
+   * waiters are served first; equal priorities keep arrival (FIFO) order.
+   */
+  acquire(priority = 0) {
     return new Promise((resolve, reject) => {
-      this.waiters.push({ resolve, reject });
+      const w = { resolve, reject, priority: Number(priority) || 0 };
+      const at = this.waiters.findIndex((x) => x.priority < w.priority);
+      if (at === -1) this.waiters.push(w);
+      else this.waiters.splice(at, 0, w);
       this._drain();
     });
   }
