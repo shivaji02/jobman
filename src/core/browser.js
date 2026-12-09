@@ -118,7 +118,7 @@ async function attachToRunningProfile() {
     const browser = await puppeteer.connect({
       browserWSEndpoint: `ws://127.0.0.1:${port}${wsPath}`,
       defaultViewport: { width: 1366, height: 850 },
-      protocolTimeout: 60_000,
+      protocolTimeout: PROTOCOL_TIMEOUT_MS,
     });
     browser.__jobmanAttached = true;
     logger.info(`[browser] attached to the already-open jobman Chrome (port ${port}) — existing tabs kept`);
@@ -128,9 +128,42 @@ async function attachToRunningProfile() {
   }
 }
 
+/**
+ * CDP call timeout. A Chrome that is busy restoring or loading many tabs (CPU at 100%,
+ * 2026-11-29) answered Page.addScriptToEvaluateOnNewDocument too slowly for the 60 s
+ * limit and the run crashed. Give it longer; a truly stuck tab is handled below.
+ */
+const PROTOCOL_TIMEOUT_MS = 180_000;
+
+/**
+ * Puppeteer sets up every new tab/frame in the background (FrameManager.initialize).
+ * When Chrome is slow, that setup rejects with a ProtocolError nobody awaits, and Node
+ * ends the whole run on the unhandled rejection. One slow tab must not kill all portals:
+ * log browser-protocol errors and keep going; anything else still crashes as before.
+ */
+const BROWSER_NOISE = /ProtocolError|protocolTimeout|Target closed|Session closed|detached Frame|Execution context was destroyed|frame was detached|Connection closed/i;
+function isBrowserProtocolError(err) {
+  return !!err && (err.name === 'ProtocolError' || err.name === 'TargetCloseError' || BROWSER_NOISE.test(`${err.name || ''} ${err.message || ''}`));
+}
+let guardInstalled = false;
+function installBrowserErrorGuard(proc = process) {
+  if (guardInstalled) return;
+  guardInstalled = true;
+  proc.on('unhandledRejection', (err) => {
+    if (isBrowserProtocolError(err)) {
+      logger.warn(`[browser] a tab did not respond in time and was left alone (${String(err.message || err).split('\n')[0].slice(0, 140)}); the run continues`);
+      return;
+    }
+    // Same as Node's default: an unexpected rejection still ends the process.
+    console.error(err);
+    proc.exit(1);
+  });
+}
+
 const MAC_CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 
 async function launch(opts = {}) {
+  installBrowserErrorGuard();
   if (!opts.fresh && process.env.JOBMAN_FRESH_BROWSER !== 'true') {
     const attached = await attachToRunningProfile();
     if (attached) {
@@ -166,6 +199,7 @@ async function launch(opts = {}) {
     headless: process.env.HEADLESS === 'true',
     userDataDir: PROFILE_DIR,
     defaultViewport: { width: 1366, height: 850 },
+    protocolTimeout: PROTOCOL_TIMEOUT_MS,
     args,
   };
   if (process.env.PUPPETEER_EXECUTABLE_PATH) {
@@ -343,6 +377,7 @@ function createTabTracker(portal) {
 module.exports = {
   launch,
   attachToRunningProfile,
+  isBrowserProtocolError,
   humanDelay,
   blockHeavyAssets,
   checkForCaptcha,

@@ -6,6 +6,21 @@
  * delays. Dedup key is the /jobs/view/<id>/ URL.
  */
 const { humanDelay, checkForCaptcha, SkipPortalError, createTabTracker, settleAttemptPages, closePageQuietly } = require('../core/browser');
+const {
+  MAX_APPS_PER_RUN: DEFAULT_MAX_APPS,
+  PAGE_TIMEOUT_MS,
+  EASY_APPLY_WAIT_MS,
+  LINKEDIN_TIME_FILTER,
+  LINKEDIN_EXP_LEVELS,
+  LINKEDIN_THRESHOLD,
+  LINKEDIN_MAX_RESULT_PAGES,
+  LINKEDIN_SATURATE_AFTER,
+  PUNE_NEAR_MISS_MIN_TITLE_SCORE,
+  HARD_REJECT_RE,
+  MAX_EXPERIENCE_YEARS,
+  MIN_EXPERIENCE_YEARS,
+  MAX_REVIEW_TABS,
+} = require('../core/constants');
 const logger = require('../core/logger');
 const { classifyLocation, byLocationPreference, SEARCH_CITIES } = require('../core/location');
 const { scoreJob, shouldApply, parseExperienceRange } = require('../core/filter');
@@ -16,8 +31,7 @@ const { emptyResults, admit, claimGate, offerIfUncertain } = require('../core/di
 // Nov 2026 UI: Easy Apply renders in a native <dialog data-testid="dialog">.
 const DIALOG_SELECTOR = 'dialog[open], [data-testid="dialog"], [role="dialog"]';
 
-const MAX_APPS_PER_RUN = Number(process.env.JOBMAN_MAX_APPS) || 30;
-const LINKEDIN_THRESHOLD = 30;
+const MAX_APPS_PER_RUN = DEFAULT_MAX_APPS;
 
 const TARGET_TITLES = {
   'react native': 100,
@@ -83,14 +97,17 @@ const LOCATION_SCORES = {
   visakhapatnam: 30,
 };
 
+// Minimum title relevance to spend a review tab on. Prevents QA/BA/Java roles
+// discovered after removing f_AL=true from eating all 25 review tab slots.
+const REVIEW_TAB_TITLE_RE = /react\s*native|expo|mobile\s*(dev|app|eng)|cross.?platform|flutter|ionic|capacitor|react\s*(dev|eng|app)|frontend|front.?end|full.?stack|node/i;
+
 function searchUrl(keywords, city = 'Hyderabad') {
-  // f_AL=true = Easy Apply only; f_E=2,3 = Entry/Associate (≈1–5 yrs)
-  // f_TPR=r604800 = past week; sortBy=DD = most recent first
+  // No f_AL filter: search all job types so external-apply jobs are discovered and
+  // their tabs are kept open for manual review. sortBy=DD = most recent first.
   const params = new URLSearchParams({
     keywords,
-    f_AL: 'true',
-    f_E: '2,3',
-    f_TPR: 'r604800',
+    f_E: LINKEDIN_EXP_LEVELS,
+    f_TPR: LINKEDIN_TIME_FILTER,
     sortBy: 'DD',
     location: `${city}, India`,
   });
@@ -411,8 +428,7 @@ async function fillScreeningFields(page, profile, resumePath = '') {
   return { ok: missing.length === 0, missing, filled: Object.keys(answers).length };
 }
 
-const PAGE_TIMEOUT_MS = 45_000;
-const EASY_APPLY_WAIT_MS = 15_000;
+// PAGE_TIMEOUT_MS and EASY_APPLY_WAIT_MS come from core/constants
 
 async function findEasyApplyButton(page) {
   return page.evaluateHandle(() => {
@@ -663,7 +679,7 @@ async function applyToJob(browser, job, profile) {
     if (description) {
       const range = parseExperienceRange((description.match(/\d+(?:\.\d+)?\s*(?:\+|-|–|to)\s*\d*\s*\+?\s*(?:yrs?|years?)/i) || [])[0] || '');
       const score = scoreJob({ title: job.title, description });
-      if (range && range.min > 3.5) return { status: 'rejected', page, reason: `experience ${range.min}+ yrs in description` };
+      if (range && range.min > MAX_EXPERIENCE_YEARS) return { status: 'rejected', page, reason: `experience ${range.min}+ yrs in description` };
       if (!shouldApply(score)) return { status: 'rejected', page, reason: `score ${score} below threshold (full description)` };
     }
     await openEasyApplyModal(page, job);
@@ -788,9 +804,9 @@ async function discoverSearch(page, { city, role }) {
   return cards;
 }
 
-const SATURATE_AFTER = Number(process.env.JOBMAN_LINKEDIN_SATURATE) || 2;
+const SATURATE_AFTER = LINKEDIN_SATURATE_AFTER;
 const SITE = 'LinkedIn';
-const MAX_RESULT_PAGES = 3;
+const MAX_RESULT_PAGES = LINKEDIN_MAX_RESULT_PAGES;
 
 async function run({ profile, dedup, dryRun, newPage, browser, approvedJobs = [], pipeline = null, portal = 'linkedin', resume: state = null, fullScan = false }) {
   // Resumable within a run: a portal retried after a crash continues where it stopped
@@ -800,6 +816,7 @@ async function run({ profile, dedup, dryRun, newPage, browser, approvedJobs = []
   const doneSearches = (st.doneSearches = st.doneSearches || new Set());
   const seenThisRun = (st.seen = st.seen || new Set()); // same job shows up under several city/query searches
   const tabs = createTabTracker('linkedin');
+  let reviewTabCount = 0;
   let page = await newPage();
   const log = (card, status, notes) => {
     if (!dryRun) dedup.append({ site: SITE, job_title: card.title, company: card.company, job_url: card.url, status, notes });
@@ -867,6 +884,25 @@ async function run({ profile, dedup, dryRun, newPage, browser, approvedJobs = []
 
         const loc = classifyLocation(card.location, card.company);
         if (!loc.allowed) {
+          // Pune with strong RN/mobile title: open a tab for manual review instead of silently skipping.
+          // All other excluded locations (Mumbai, NCR, etc.) are still silently dropped.
+          const titleScoreForLoc = calculateTitleScore(card.title);
+          if (/pune/i.test(card.location || '') && titleScoreForLoc >= PUNE_NEAR_MISS_MIN_TITLE_SCORE) {
+            const pPage = await browser.newPage().catch(() => null);
+            if (pPage) {
+              await pPage.goto(card.url, { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+              const entry = { ...job, companyUrl: card.url, reason: `manual-apply — ${loc.reason} (tab kept for review)` };
+              results.manualApply.push(entry);
+              tabs.trackManualApply(entry, card.url);
+              log(card, 'manual-apply', `${loc.reason} (tab kept for review)`);
+              logger.info(`[linkedin] → Pune near-miss opened for review: ${card.title} @ ${card.company}`);
+            } else {
+              job.reason = loc.reason;
+              results.skipped.push(job);
+              log(card, 'skipped', loc.reason);
+            }
+            continue;
+          }
           job.reason = loc.reason;
           results.skipped.push(job);
           log(card, 'skipped', loc.reason);
@@ -884,8 +920,20 @@ async function run({ profile, dedup, dryRun, newPage, browser, approvedJobs = []
         }
         // Cards rarely carry experience, but titles do ("9+ Yrs", "3-5 years").
         const range = parseExperienceRange((card.title.match(/\d+(?:\.\d+)?\s*(?:\+|-|–|to)?\s*\d*\s*\+?\s*(?:yrs?|years?)/i) || [])[0] || '');
-        if (range && (range.min > 3.5 || range.max < 1.5)) {
+        if (range && (range.min > MAX_EXPERIENCE_YEARS || range.max < MIN_EXPERIENCE_YEARS)) {
           job.reason = `experience ${range.min}-${range.max} yrs out of range`;
+          if (reviewTabCount < MAX_REVIEW_TABS && REVIEW_TAB_TITLE_RE.test(card.title)) {
+            const rPage = await browser.newPage().catch(() => null);
+            if (rPage) {
+              await rPage.goto(card.url, { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+              reviewTabCount++;
+              const entry = { ...job, companyUrl: card.url, reason: `manual-apply — ${job.reason} (tab kept for review)` };
+              results.manualApply.push(entry);
+              tabs.trackManualApply(entry, card.url);
+              log(card, 'manual-apply', `${job.reason} (tab kept for review)`);
+              continue;
+            }
+          }
           results.skipped.push(job);
           log(card, 'skipped', job.reason);
           continue;
@@ -897,6 +945,18 @@ async function run({ profile, dedup, dryRun, newPage, browser, approvedJobs = []
         if (!passesThreshold) {
           if (offerIfUncertain(pipeline, portal, job, card, SITE)) continue;
           job.reason = `score ${score} below threshold`;
+          if (reviewTabCount < MAX_REVIEW_TABS && REVIEW_TAB_TITLE_RE.test(card.title)) {
+            const rPage = await browser.newPage().catch(() => null);
+            if (rPage) {
+              await rPage.goto(card.url, { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+              reviewTabCount++;
+              const entry = { ...job, companyUrl: card.url, reason: `manual-apply — ${job.reason} (tab kept for review)` };
+              results.manualApply.push(entry);
+              tabs.trackManualApply(entry, card.url);
+              log(card, 'manual-apply', `${job.reason} (tab kept for review)`);
+              continue;
+            }
+          }
           results.skipped.push(job);
           log(card, 'skipped', job.reason);
           continue;
@@ -924,10 +984,23 @@ async function run({ profile, dedup, dryRun, newPage, browser, approvedJobs = []
           await humanDelay(1500, 2500);
         }
         if (outcome.status === 'rejected') {
-          await settleAttemptPages(attemptPages, null);
-          job.reason = outcome.reason;
-          results.skipped.push(job);
-          log(card, 'skipped', job.reason);
+          // Hard rejects (10+ years required, description confirms wrong stack) → close tab.
+          // Near-misses (score just below threshold, borderline experience) → keep tab for review.
+          const hardReject = HARD_REJECT_RE.test(outcome.reason || '');
+          const keepTab = hardReject ? null : outcome.page;
+          await settleAttemptPages(attemptPages, keepTab);
+          if (keepTab) {
+            const tabUrl = (() => { try { return keepTab.url?.() || card.url; } catch { return card.url; } })();
+            const entry = { ...job, companyUrl: tabUrl, reason: `near-miss: ${outcome.reason}` };
+            results.manualApply.push(entry);
+            tabs.trackManualApply(entry, tabUrl);
+            log(card, 'manual-apply', `near-miss: ${outcome.reason}`);
+            logger.info(`[linkedin] → near-miss tab kept for review: ${card.title} — ${outcome.reason}`);
+          } else {
+            job.reason = outcome.reason;
+            results.skipped.push(job);
+            log(card, 'skipped', job.reason);
+          }
           continue;
         }
         const keepPage = outcome.status === 'applied' ? null : outcome.page;

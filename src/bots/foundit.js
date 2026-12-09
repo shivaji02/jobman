@@ -3,7 +3,8 @@
  *
  * Search:  https://www.foundit.in/srp/results?query=<q>&locations=<city>
  * The results page is an SPA: clicking a card opens its detail panel on the
- * right, which has an "Apply Now" button (#applyNowBtn). Cards carry the job id
+ * right, which has an "Apply Now" button (#applyNowBtn; on the direct /job/<id> page
+ * it is button#applyBtn.jobMainInfoCard__applyButton). Cards carry the job id
  * in the element id and have no hrefs, so the dedup key is the synthetic
  * https://www.foundit.in/job/<id>.
  *
@@ -92,17 +93,27 @@ async function openCard(page, id) {
   return page.evaluate(() => (document.querySelector('.jobDescriptionNew')?.innerText || '').slice(0, 4000));
 }
 
+/**
+ * This job's own Apply control, most specific first. The direct /job/<id> page
+ * (2026-11-28) has no #applyNowBtn; it uses button#applyBtn in the main info card
+ * and in the sticky header. Other #applyBtn buttons on that page belong to
+ * similar/personalised job cards and must never be clicked.
+ */
+const APPLY_SELECTORS = ['#applyNowBtn', 'button#applyBtn[class*="jobMainInfoCard__apply"]', 'button#applyBtn[class*="jobScrollHeader__apply"]'];
+const CLOSED_RE = /no longer accepting applications|position closed|this job (has )?expired|job is closed/i;
+
 /** Click the visible Apply Now button; returns the button label seen, or '' if absent. */
 function clickApplyNow(page) {
-  return page.evaluate(() => {
+  return page.evaluate((sels) => {
     const visible = (el) => !!(el.offsetWidth || el.offsetHeight);
-    const btn = Array.from(document.querySelectorAll('#applyNowBtn')).find(visible);
+    let btn = null;
+    for (const sel of sels) { btn = Array.from(document.querySelectorAll(sel)).find(visible); if (btn) break; }
     if (!btn) return '';
     const label = (btn.textContent || '').replace(/\s+/g, ' ').trim();
     if (/^applied$/i.test(label)) return label;
     btn.click();
     return label;
-  });
+  }, APPLY_SELECTORS);
 }
 
 async function applyToCard(page, browser, card) {
@@ -114,17 +125,19 @@ async function applyToCard(page, browser, card) {
   // Wait for a definite outcome instead of a fixed sleep.
   const outcome = await page
     .waitForFunction(
-      () => {
+      (sels) => {
         const visible = (el) => !!(el.offsetWidth || el.offsetHeight);
         if (Array.from(document.querySelectorAll('input[type="password"]')).some(visible)) return 'login';
-        const btn = Array.from(document.querySelectorAll('#applyNowBtn')).find(visible);
+        let btn = null;
+        for (const sel of sels) { btn = Array.from(document.querySelectorAll(sel)).find(visible); if (btn) break; }
         if (btn && /^applied$/i.test((btn.textContent || '').trim())) return 'applied';
         const text = document.body.innerText;
         if (/applied successfully|successfully applied|you have applied|application (has been )?(sent|submitted)/i.test(text)) return 'applied';
         if (/please login\/register to apply|login to apply/i.test(text) && document.querySelector('[class*="login"] input')) return 'login';
         return false;
       },
-      { timeout: 6000, polling: 250 }
+      { timeout: 6000, polling: 250 },
+      APPLY_SELECTORS
     )
     .then((h) => h.jsonValue())
     .catch(() => '');
@@ -157,18 +170,41 @@ async function applyApprovedJob(browser, job) {
     try { await checkForCaptcha(page); } catch (err) {
       return { status: 'manual-apply', submitted: false, page, reason: `Foundit verification barrier; complete it in the open tab: ${err.message}` };
     }
-    const state = await page.evaluate(() => ({
+    // The detail page hydrates late: the Apply control appears seconds after DOM load (2026-11-28).
+    await page
+      .waitForFunction(
+        (sels, closedSrc) => {
+          const text = `${document.title} ${(document.body?.innerText || '').slice(0, 3000)}`;
+          return new RegExp(closedSrc, 'i').test(text) || /login to apply|please login\/register/i.test(text) || sels.some((sel) => document.querySelector(sel));
+        },
+        { timeout: 15_000, polling: 300 },
+        APPLY_SELECTORS,
+        CLOSED_RE.source
+      )
+      .catch(() => {});
+    const state = await page.evaluate((sels) => ({
+      docTitle: document.title || '',
       text: (document.body?.innerText || '').slice(0, 5000),
       title: document.querySelector('.jobTitle')?.textContent?.trim() || document.querySelector('h1')?.textContent?.trim() || '',
       company: document.querySelector('.companyName')?.textContent?.trim() || '',
-      apply: !!document.querySelector('#applyNowBtn'),
-    }));
+      apply: sels.some((sel) => document.querySelector(sel)),
+    }), APPLY_SELECTORS);
     if (/please login\/register to apply|login to apply/i.test(state.text) || await page.$('input[type="password"]')) {
       return { status: 'manual-apply', submitted: false, page, reason: 'Foundit requires sign-in; complete it in the open tab' };
     }
-    const contains = (haystack, needle) => !needle || haystack.toLowerCase().includes(String(needle).toLowerCase());
-    if (!contains(state.text, job.title) || !contains(state.text, job.company) || !state.apply) {
-      return { status: 'manual-apply', submitted: false, page, reason: 'could not verify the saved job title, employer, and Apply control on its direct page; no click made' };
+    if (CLOSED_RE.test(`${state.docTitle} ${state.text.slice(0, 1500)}`)) {
+      return { status: 'expired', submitted: false, page, reason: 'posting closed on Foundit (no longer accepting applications)' };
+    }
+    // Compare loosely: dashes and spacing differ between the card and the page.
+    const norm = (v) => String(v || '').toLowerCase().replace(/[\u2010-\u2015-]+/g, '-').replace(/\s+/g, ' ').trim();
+    const contains = (haystack, needle) => !needle || norm(haystack).includes(norm(needle));
+    const missing = [
+      !contains(`${state.title}\n${state.text}`, job.title) && 'job title',
+      !contains(state.text, job.company) && 'employer',
+      !state.apply && 'Apply control',
+    ].filter(Boolean);
+    if (missing.length) {
+      return { status: 'manual-apply', submitted: false, page, reason: `could not verify the ${missing.join(', ')} on its direct page; no click made` };
     }
     const outcome = await applyToCard(page, browser, { id: parsed.pathname.split('/').filter(Boolean).at(-1), title: job.title, company: job.company });
     if (outcome.status === 'applied' || outcome.status === 'already-applied' || (outcome.status === 'manual-apply' && outcome.page)) await page.close().catch(() => {});

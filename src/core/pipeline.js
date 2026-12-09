@@ -20,7 +20,7 @@
  */
 const { Semaphore, sleep } = require('./concurrency');
 const { normalizeJobUrl, jobFingerprint } = require('./dedup');
-const { evaluateJob, unresolved, evidenceSnippets } = require('./evaluate');
+const { evaluateJob, unresolved, evidenceSnippets, rolePriority } = require('./evaluate');
 const { evidenceNote } = require('./evidence');
 const fs = require('fs');
 const path = require('path');
@@ -28,6 +28,7 @@ const { parseExperienceRange, experienceFromText } = require('./filter');
 const { createVerificationQueue } = require('./verification-queue');
 const { createManualActions } = require('./manual-actions');
 const { autoApplyGate, autoApplyEnabled, DIRECT_SUBMIT_PORTALS } = require('./auto-apply');
+const { classifyPageLocation } = require('./location');
 
 /** Side-effect files (data/*.json) are written only in real runs, never by tests or dry runs. */
 const realRunSideEffects = (dryRun) => !dryRun && !process.env.NODE_TEST_CONTEXT;
@@ -96,6 +97,9 @@ function createPipeline({
   now = () => Date.now(),
   diagnosticsFile = null,
   autoApply = autoApplyEnabled(),
+  // Find mode (npm run find): evaluate and queue matches, never submit. New matches are
+  // collected in `found` so the runner can open a tab for each.
+  openOnly = false,
   verificationQueue = realRunSideEffects(dryRun) && process.env.JOBMAN_VERIFICATION_QUEUE !== '0' ? createVerificationQueue() : null,
   manualActions = realRunSideEffects(dryRun) ? createManualActions() : null,
 } = {}) {
@@ -134,9 +138,12 @@ function createPipeline({
       });
   }
 
-  async function inStage(stage, sem, fn) {
+  // React Native → mobile → rest, wherever jobs wait for a slot (user request 2026-11-28).
+  const prio = (rec) => (rec.priority ??= rolePriority(rec.job?.title, rec.fullText || rec.cardText));
+
+  async function inStage(stage, sem, fn, priority = 0) {
     const queued = now();
-    const release = await sem.acquire();
+    const release = await sem.acquire(priority);
     metrics[stage].waitMs.push(now() - queued);
     try {
       return await track(stage, fn);
@@ -316,6 +323,21 @@ function createPipeline({
 
   // ------------------------------------------------------------------ stages
 
+  /**
+   * Some portals (Wellfound) show the location only on the posting page. Adopt it
+   * when the card had none, and skip the job when that location is outside policy.
+   */
+  function rejectOnPageLocation(rec, r) {
+    if (!r?.ok || !r.location || rec.job.location) return false;
+    rec.job.location = r.location;
+    const c = classifyPageLocation(r.location, rec.job.company);
+    if (c.allowed) return false;
+    P(rec.portal).rejected++;
+    csv(rec, 'skipped', c.reason);
+    finalize(rec, 'skipped', { reason: c.reason });
+    return true;
+  }
+
   async function run(rec) {
     try {
       // ---- enrich ----
@@ -324,7 +346,7 @@ function createPipeline({
       let whyNot = '';
       if (!full && enricher) {
         rec.stage = 'enriching';
-        const r = await inStage('enrich', sems.enrich, () => enricher.enrich({ url: rec.job.detailUrl || rec.job.url }));
+        const r = await inStage('enrich', sems.enrich, () => enricher.enrich({ url: rec.job.detailUrl || rec.job.url }), prio(rec));
         if (r.ok) {
           full = r.text;
           posted = r.postedDaysAgo;
@@ -338,6 +360,7 @@ function createPipeline({
           queueVerification(rec, `full description not read: ${whyNot}`, r.blocked ? 'blocked' : 'transient');
         }
         rec.enrichment = { ok: !!r.ok, via: r.via || null, cached: !!r.cached, error: r.error || null, blocked: r.blocked || null };
+        if (rejectOnPageLocation(rec, r)) return;
       } else if (!full) {
         whyNot = 'enrichment disabled';
         rec.enrichment = { ok: false, error: whyNot };
@@ -374,10 +397,11 @@ function createPipeline({
       // queued jobs stayed pending forever). Re-read only jobs that are eligible.
       if (autoApply && rec.enrichment?.cached && enricher) {
         rec.stage = 'enriching';
-        const r = await inStage('enrich', sems.enrich, () => enricher.enrich({ url: rec.job.detailUrl || rec.job.url, fresh: true }));
+        const r = await inStage('enrich', sems.enrich, () => enricher.enrich({ url: rec.job.detailUrl || rec.job.url, fresh: true }), prio(rec));
         if (r.ok && r.text) {
           rec.fullText = r.text;
           rec.enrichment = { ok: true, via: r.via || null, cached: false, error: null, blocked: null };
+          if (rejectOnPageLocation(rec, r)) return;
           const fresh = evaluateJob({ title: rec.job.title, description: r.text, experienceText: rec.experienceText, source: 'full', postedDaysAgo: r.postedDaysAgo ?? undefined });
           if (fresh.decision === 'rejected') {
             counters.rejectedAfterEnrich++;
@@ -397,7 +421,15 @@ function createPipeline({
 
       // ---- prepare ----
       rec.stage = 'preparing';
-      await inStage('prepare', sems.prepare, async () => prepare(rec));
+      await inStage('prepare', sems.prepare, async () => prepare(rec), prio(rec));
+
+      if (openOnly) {
+        if (!rec.existingApproval) found.push(rec);
+        rec.stage = 'awaiting_approval';
+        counters.awaitingApproval++;
+        P(rec.portal).awaiting++;
+        return; // finalized as awaitingApproval at drain; nothing is submitted
+      }
 
       // ---- autonomous approval (JOBMAN_AUTO_APPLY=1) ----
       if (autoApply) {
@@ -519,7 +551,7 @@ function createPipeline({
     rec.stage = 'queued_submit';
     const lock = portalLocks.get(rec.portal) || portalLocks.set(rec.portal, new Semaphore(1, { name: `submit:${rec.portal}` })).get(rec.portal);
     const queued = now();
-    const releasePortal = await lock.acquire();
+    const releasePortal = await lock.acquire(prio(rec));
     let view = null;
     try {
       view = store ? store.view(rec.portal, { site: rec.site }) : null;
@@ -638,10 +670,10 @@ function createPipeline({
 
   /** Pick up approvals made from another terminal while the run is going. */
   function pollApprovals() {
-    if (!approvals || closed) return;
+    if (!approvals || closed || openOnly) return;
     let approved;
     try {
-      approved = approvals.list({ status: 'approved' });
+      approved = approvals.list({ status: 'approved' }).sort((a, b) => rolePriority(b.title) - rolePriority(a.title));
     } catch (err) {
       logger.debug(`[pipeline] approvals not readable: ${err.message}`);
       return;
@@ -666,6 +698,7 @@ function createPipeline({
     }
   }
   const carried = new Set();
+  const found = [];
 
   function startPolling(intervalMs = 10_000) {
     pollApprovals();
@@ -685,7 +718,11 @@ function createPipeline({
     if (pollTimer) clearInterval(pollTimer);
     for (const rec of records.values()) {
       if (rec.final) continue;
-      if (rec.stage === 'awaiting_approval') finalize(rec, 'awaitingApproval', { reason: `prepared — approve with: npm run approve -- ${rec.approvalId || '<id>'}` });
+      if (rec.stage === 'awaiting_approval') {
+        // Say WHY auto-apply held it (2026-11-28: 50 held jobs showed no reason at all).
+        const held = rec.autoBlockers?.length ? `held by auto-apply: ${rec.autoBlockers.join('; ').slice(0, 200)} — ` : '';
+        finalize(rec, 'awaitingApproval', { reason: `${held}prepared — approve with: npm run approve -- ${rec.approvalId || '<id>'}` });
+      }
       else finalize(rec, 'failed', { reason: `pipeline stopped in stage ${rec.stage}` });
     }
   }
@@ -710,7 +747,7 @@ function createPipeline({
     };
   }
 
-  return { offer, drain, close, startPolling, pollApprovals, resultsFor, results: out, carryOver, snapshot, metricsSummary, approvedJobs, records };
+  return { offer, drain, close, startPolling, pollApprovals, resultsFor, results: out, carryOver, snapshot, metricsSummary, approvedJobs, records, found };
 }
 
 /** Merge pipeline buckets into the portal results the bots returned. */

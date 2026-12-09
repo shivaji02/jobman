@@ -163,6 +163,50 @@ function mergeAttempts(first, second) {
 
 // ---------------------------------------------------------------- main
 
+/**
+ * Open one tab per newly found match. Jobs opened by an earlier find run are not
+ * reopened (data/opened-tabs.json), so each run shows only fresh openings.
+ */
+function orderFound(found) {
+  const { rolePriority } = require('./core/evaluate');
+  const { classifyLocation } = require('./core/location');
+  const prio = (r) => r.priority ?? rolePriority(r.job?.title, r.fullText || r.cardText);
+  const rank = (r) => classifyLocation(r.job?.location || '', r.job?.company).rank;
+  return [...found].sort((a, b) => prio(b) - prio(a) || rank(a) - rank(b) || (b.verdict?.score ?? 0) - (a.verdict?.score ?? 0));
+}
+
+async function openFoundTabs(found, { newPage, stateDir, maxTabs = 30, gapMs = 700 } = {}) {
+  const file = path.join(stateDir, '..', 'opened-tabs.json');
+  let seen = {};
+  try { seen = JSON.parse(fs.readFileSync(file, 'utf8')); } catch { /* first run */ }
+  const fresh = orderFound(found).filter((r) => !seen[r.key]).slice(0, Math.max(0, maxTabs));
+  const opened = [];
+  for (const r of fresh) {
+    const url = r.job.detailUrl || r.job.url;
+    const entry = { title: r.job.title, company: r.job.company, location: r.job.location || '', portal: r.portal, url };
+    try {
+      const page = await newPage();
+      // Do not wait for each page to finish loading; Chrome loads them side by side.
+      page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60_000 }).catch(() => {});
+    } catch (err) {
+      entry.error = String(err.message || err).slice(0, 80);
+    }
+    seen[r.key] = new Date().toISOString();
+    opened.push(entry);
+    logger.info(`[find] opened: ${entry.title} @ ${entry.company}${entry.location ? ` (${entry.location})` : ''} — ${url}`);
+    await sleep(gapMs);
+  }
+  try {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, JSON.stringify(seen, null, 2));
+  } catch (err) {
+    logger.warn(`[find] could not save opened-tabs list: ${err.message}`);
+  }
+  const more = orderFound(found).filter((r) => !seen[r.key]).length;
+  logger.info(`[find] opened ${opened.length} new tab(s)${more ? `; ${more} more match(es) kept for the next run (limit ${maxTabs})` : ''}`);
+  return opened;
+}
+
 async function runParallel(opts = {}) {
   const {
     dryRun = false,
@@ -190,6 +234,9 @@ async function runParallel(opts = {}) {
     enricher: enricherOpt,
     adapters = ADAPTERS,
     reportSuffix = '',
+    // Find mode (npm run find): discover + evaluate only; never submit; open a tab per new match.
+    openOnly = false,
+    maxTabs = Number(process.env.JOBMAN_FIND_MAX_TABS) || 30,
   } = opts;
   const runner = require('./runner');
   const bots = botsOpt || runner.BOTS;
@@ -197,7 +244,8 @@ async function runParallel(opts = {}) {
   // another terminal while this run is going are picked up live by the pipeline.
   const approvals = approvalsOpt === null ? null : approvalsOpt || createApprovalStore({ file: path.join(stateDir, '..', dryRun ? 'approvals.dry-run.json' : 'approvals.json') });
   for (const url of approvedJobsOpt || []) approvals?.approveUrl(url);
-  const approvedJobs = normalizeApprovals([...(approvedJobsOpt || []), ...(approvals ? [...approvals.approvedKeys()] : [])]);
+  // Find mode submits nothing, so no approval may reach a bot or the pipeline.
+  const approvedJobs = openOnly ? normalizeApprovals([]) : normalizeApprovals([...(approvedJobsOpt || []), ...(approvals ? [...approvals.approvedKeys()] : [])]);
   const portals = (portalsOpt || runner.PORTALS_IN_PRIORITY_ORDER).filter((p) => bots[p]);
   const rec = recommendedLimits();
   const limits = {
@@ -276,8 +324,8 @@ async function runParallel(opts = {}) {
   const enricher = !enrich ? null : enricherOpt || createEnricher({ newPage: livePage, useCache: !fullScan, cacheFile: path.join(stateDir, '..', 'jd-cache.json') });
   const diagnosticsStamp = new Date(t0).toISOString().replace(/[:.]/g, '-');
   const diagnosticsFile = path.join(stateDir, `candidate-diagnostics-${date}${dryRun ? '-dry-run' : ''}-${diagnosticsStamp}.jsonl`);
-  const pipeline = createPipeline({ enricher, approvals, store, log, dryRun, profile: profileForPipeline, adapters, browser, approvedJobs, diagnosticsFile });
-  pipeline.startPolling(Number(process.env.JOBMAN_APPROVAL_POLL_MS) || 10_000);
+  const pipeline = createPipeline({ enricher, approvals, store, log, dryRun, profile: profileForPipeline, adapters, browser, approvedJobs, diagnosticsFile, ...(openOnly ? { openOnly: true, autoApply: false } : {}) });
+  if (!openOnly) pipeline.startPolling(Number(process.env.JOBMAN_APPROVAL_POLL_MS) || 10_000);
   const portalState = Object.fromEntries(portals.map((p) => [p, {}]));
 
   // ---- resources + adaptive control ----
@@ -488,9 +536,10 @@ async function runParallel(opts = {}) {
   // Recover prepared jobs that were not rediscovered this run. A saved approval
   // alone is never proof that the job remains open: only live ATS reads enter
   // the normal matching/auto-approval path. This is deliberately bounded.
-  if (process.env.JOBMAN_AUTO_APPLY === '1' && !store.shuttingDown) {
+  if (process.env.JOBMAN_AUTO_APPLY === '1' && !openOnly && !store.shuttingDown) {
     const { parseAtsUrl, fetchPosting } = require('./core/ats');
-    const pending = approvals.list({ status: 'pending' });
+    const { rolePriority } = require('./core/evaluate');
+    const pending = approvals.list({ status: 'pending' }).sort((a, b) => rolePriority(b.title) - rolePriority(a.title));
     const maxRecovery = Math.max(0, Number(process.env.JOBMAN_PENDING_RECOVERY_LIMIT) || 25);
     let recoveredPending = 0;
     for (const entry of pending) {
@@ -541,6 +590,9 @@ async function runParallel(opts = {}) {
   for (const p of portals) results[p] = results[p] || emptyResults('not started — run stopped');
   const ordered = Object.fromEntries(portals.map((p) => [p, results[p]]));
   mergePipelineResults(ordered, pipeline);
+  // ---- find mode: open a tab for each new match, React Native first ----
+  const openedTabs = openOnly && !dryRun && !store.shuttingDown ? await openFoundTabs(pipeline.found, { newPage: livePage, stateDir, maxTabs }) : [];
+
   // Persist the merged results so --resume reports pipeline outcomes too.
   for (const p of portals) if (checkpoint.portals[p]) checkpoint.portals[p].result = ordered[p];
   saveCheckpoint(stateDir, dryRun, checkpoint);
@@ -559,6 +611,7 @@ async function runParallel(opts = {}) {
     discoveryMs: discoveryDoneAt - t0,
     pipeline: pipeline.metricsSummary(wallMs),
     carryOver: pipeline.carryOver,
+    openedTabs,
     searchLogs: Object.fromEntries(portals.filter((p) => results[p]?.searchLog).map((p) => [p, results[p].searchLog])),
     diagnosticsFile,
     funnel: reconcileAll(ordered, { dryRun }).total,
@@ -567,7 +620,7 @@ async function runParallel(opts = {}) {
 
   if (browser && opts.closeBrowser !== false) {
     const needsKeepTabs = !dryRun && portals.some((p) => runner.KEEP_TABS_PORTALS.has(p));
-    if (needsKeepTabs || browser.__jobmanAttached) await runner.keepBrowserOpen(browser);
+    if (needsKeepTabs || openedTabs.length || browser.__jobmanAttached) await runner.keepBrowserOpen(browser);
     else await browser.close().catch(() => {});
   }
   releaseLock();
@@ -653,6 +706,10 @@ function parallelSection(m) {
     lines.push(`Slowest: ${slow.map((x) => `"${x.query}" @ ${x.city} ${sec(x.ms)}`).join(' · ')}`);
   }
 
+  if (m.openedTabs?.length) {
+    lines.push('', `## Opened for you (${m.openedTabs.length} tabs, React Native first)`, '');
+    for (const t of m.openedTabs) lines.push(`- **${t.title}** — ${t.company}${t.location ? ` — ${t.location}` : ''} — ${t.url}${t.error ? ` (tab did not load: ${t.error})` : ''}`);
+  }
   if (m.carryOver?.length) {
     lines.push('', '### Approved earlier, submitted this run', '');
     for (const c of m.carryOver) lines.push(`- **${c.title}** — ${c.company} — ${c.url} → ${c.outcome}${c.reason ? ` (${c.reason})` : ''}`);
@@ -670,4 +727,4 @@ function pct(list, p) {
   return s[Math.min(s.length - 1, Math.floor((p / 100) * s.length))];
 }
 
-module.exports = { runParallel, buildUnits, mergeAttempts, acquireLock, loadCheckpoint, saveCheckpoint };
+module.exports = { runParallel, openFoundTabs, orderFound, buildUnits, mergeAttempts, acquireLock, loadCheckpoint, saveCheckpoint };

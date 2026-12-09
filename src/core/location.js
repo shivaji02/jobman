@@ -10,7 +10,10 @@
  *     mentions it anywhere, the job is rejected.
  *   - A posting with an explicit non-southern location is rejected.
  *   - Postings with no location at all are allowed (portal cards often omit it).
- *   - Pure "Remote" is rejected unless it also names a southern city.
+ *   - Remote roles open to India are allowed (user, 2026-11-28), ranked after the
+ *     cities: "Remote - India" → city "Remote (India)". Remote tied to another
+ *     country only is rejected. Plain "Remote" passes discovery with no city; the
+ *     full description must then show India (core/direct, core/auto-apply).
  */
 
 // Ordered by preference; lower rank = better. Aliases are matched as whole words.
@@ -57,6 +60,15 @@ const NON_SOUTH = [
   'dehradun', 'nashik', 'rajkot', 'guwahati', 'goa',
 ];
 
+const REMOTE_RE = /\b(remote|work from home|wfh|anywhere)\b/;
+const REMOTE_INDIA = 'Remote (India)';
+// Countries/regions that make a remote role "abroad only" when India is not named.
+const FOREIGN = [
+  'us', 'usa', 'united states', 'america', 'canada', 'uk', 'united kingdom', 'england', 'europe', 'eu', 'emea',
+  'germany', 'france', 'netherlands', 'poland', 'spain', 'portugal', 'ireland', 'australia', 'new zealand',
+  'singapore', 'malaysia', 'philippines', 'indonesia', 'uae', 'dubai', 'brazil', 'mexico', 'latam', 'argentina',
+];
+
 function norm(text) {
   return String(text || '').toLowerCase().replace(/[^a-z0-9\s]+/g, ' ').replace(/\s+/g, ' ').trim();
 }
@@ -94,10 +106,29 @@ function classifyLocation(text, company = '') {
   const other = NON_SOUTH.find((t) => has(blob, t));
   if (other) return { allowed: false, reason: `location outside south india (${other})`, city: null, rank: Infinity };
 
-  if (/\b(remote|work from home|wfh|anywhere)\b/.test(blob) && blob.length < 60) {
-    return { allowed: false, reason: 'remote-only, no south india city', city: null, rank: Infinity };
+  if (REMOTE_RE.test(blob)) {
+    if (has(blob, 'india') || has(blob, 'ist')) return { allowed: true, reason: 'remote (india)', city: REMOTE_INDIA, rank: SOUTH_CITIES.length + 0.5 };
+    // Country check only on a short location field: descriptions say "join us".
+    if (blob.length < 60) {
+      const abroad = FOREIGN.find((t) => has(blob, t));
+      if (abroad) return { allowed: false, reason: `remote outside india (${abroad})`, city: null, rank: Infinity };
+      return { allowed: true, reason: 'remote, india not confirmed yet', city: null, rank: SOUTH_CITIES.length + 2 };
+    }
   }
   return { allowed: true, reason: 'location unknown', city: null, rank: SOUTH_CITIES.length + 1 };
+}
+
+/**
+ * Classify a structured location FIELD read from a posting page (e.g. Wellfound's
+ * header "New York City • In office"), not free text. Unlike classifyLocation, a
+ * named place that is neither an allowed city nor India means the job is elsewhere.
+ */
+function classifyPageLocation(field, company = '') {
+  const c = classifyLocation(field, company);
+  const blob = norm(field);
+  if (!blob || !c.allowed || c.city) return c;
+  if (has(blob, 'india') || REMOTE_RE.test(blob)) return c;
+  return { allowed: false, reason: `location outside india (${String(field).trim().slice(0, 60)})`, city: null, rank: Infinity };
 }
 
 /** Stable sort helper: Hyderabad first, then by city preference, unknown last. */
@@ -109,6 +140,6 @@ function byLocationPreference(a, b) {
 // JOBMAN_CITIES=hyderabad,bangalore narrows a run (testing, or a quick daytime pass).
 const SEARCH_CITIES = process.env.JOBMAN_CITIES
   ? process.env.JOBMAN_CITIES.split(',').map((c) => c.trim().toLowerCase()).filter(Boolean)
-  : ['hyderabad', 'bangalore', 'chennai', 'kochi', 'coimbatore', 'trivandrum', 'visakhapatnam', 'pune'];
+  : ['hyderabad', 'bangalore', 'chennai', 'kochi', 'coimbatore', 'trivandrum', 'visakhapatnam', 'vijayawada', 'pune'];
 
-module.exports = { classifyLocation, isGoodCompany, GOOD_COMPANIES, byLocationPreference, SEARCH_CITIES, SOUTH_CITIES };
+module.exports = { classifyLocation, classifyPageLocation, isGoodCompany, GOOD_COMPANIES, byLocationPreference, SEARCH_CITIES, SOUTH_CITIES, REMOTE_INDIA };

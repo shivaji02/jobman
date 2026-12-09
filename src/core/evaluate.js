@@ -35,6 +35,18 @@ const ROLE_FAMILY = /react|front[- ]?end|mobile|full[- ]?stack|\bnode\b|node\.?j
 /** Descriptions shorter than this are treated as card snippets, whatever the caller says. */
 const MIN_FULL_DESCRIPTION = 400;
 
+/**
+ * Apply-order priority: React Native first, then other mobile / cross-platform roles,
+ * then everything else. Title decides; description only breaks a tie toward RN.
+ */
+function rolePriority(title = '', text = '') {
+  const t = String(title || '');
+  if (/react[\s-]?native|\brn\b|\bexpo\b/i.test(t)) return 2;
+  if (/\bmobile\b|cross[- ]platform|hybrid\s+app|\bapp\s+developer\b/i.test(t)) return 1;
+  if (/react[\s-]?native/i.test(String(text || '').slice(0, 4000))) return 1;
+  return 0;
+}
+
 function isRoleFamily(title) {
   return ROLE_FAMILY.test(String(title || ''));
 }
@@ -107,4 +119,4 @@ function evidenceSnippets(text, max = 3) {
   return hits.slice(0, max);
 }
 
-module.exports = { evaluateJob, unresolved, isRoleFamily, evidenceSnippets, RULES_VERSION, ROLE_FAMILY, MIN_FULL_DESCRIPTION };
+module.exports = { evaluateJob, unresolved, isRoleFamily, rolePriority, evidenceSnippets, RULES_VERSION, ROLE_FAMILY, MIN_FULL_DESCRIPTION };

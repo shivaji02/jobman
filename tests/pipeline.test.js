@@ -26,7 +26,7 @@ function setup({ enrich = {}, adapters = {}, dryRun = false, submitTimeoutMs, ap
       this.calls.push(url);
       await sleep(5);
       const r = enrich[url];
-      return r ? { ok: true, text: r } : { ok: false, error: 'HTTP 403' };
+      return r ? (typeof r === 'string' ? { ok: true, text: r } : { ok: true, ...r }) : { ok: false, error: 'HTTP 403' };
     },
     flush() {},
     stats: {},
@@ -315,4 +315,43 @@ test('approved submissions run concurrently up to the configured three-worker bo
   await pipeline.drain();
   assert.equal(state.peak, 3);
   assert.equal(approvals.list({ status: 'submitted' }).length, 4);
+});
+
+test('a Wellfound job whose page shows a foreign location is skipped; a Hyderabad one is kept with its city', async () => {
+  const ny = 'https://wellfound.com/jobs/5138168';
+  const hyd = 'https://wellfound.com/jobs/5143302';
+  const { pipeline, approvals, csv } = setup({ enrich: {
+    [ny]: { text: RN_JD, location: 'New York City • In office' },
+    [hyd]: { text: RN_JD, location: 'Hyderabad' },
+  } });
+  pipeline.offer('wellfound', { title: 'React Native Engineer', company: 'Award Scholar', url: ny }, { text: 'React Native Engineer' });
+  pipeline.offer('wellfound', { title: 'React Native Developer', company: 'Livaa', url: hyd }, { text: 'React Native Developer' });
+  await pipeline.drain();
+  const b = pipeline.resultsFor('wellfound');
+  assert.equal(b.skipped.length, 1);
+  assert.match(b.skipped[0].reason, /outside india \(New York City/);
+  assert.match(csv(), /skipped,.*outside india/);
+  const pending = approvals.list({ status: 'pending' });
+  assert.equal(pending.length, 1);
+  assert.equal(pending[0].location, 'Hyderabad');
+});
+
+test('find mode (openOnly): matches are collected, never submitted, even when approved', async () => {
+  const url = 'https://www.linkedin.com/jobs/view/77/';
+  let submitted = 0;
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'pipe-'));
+  const log = createLog(path.join(dir, 'log.csv'));
+  log.load();
+  const store = createJobStore({ dedup: log, stateDir: dir, applyLimit: 2, dryRun: false });
+  const approvals = createApprovalStore({ file: path.join(dir, 'approvals.json') });
+  approvals.approveUrl(url);
+  const enricher = { async enrich() { return { ok: true, text: RN_JD }; }, flush() {}, stats: {} };
+  const adapters = { linkedin: { async applyApprovedJob() { submitted++; return { status: 'applied' }; } } };
+  const pipeline = createPipeline({ enricher, approvals, store, log, adapters, profile: { current_ctc: '' }, logger: quiet, selectResume: () => 'rn.pdf', browser: {}, openOnly: true, autoApply: false, approvedJobs: new Set([url]) });
+  pipeline.offer('linkedin', { title: 'React Native Developer', company: 'Acme', url, location: 'Hyderabad' }, { text: 'React Native Developer Acme Hyderabad' });
+  pipeline.pollApprovals();
+  await pipeline.drain();
+  assert.equal(submitted, 0);
+  assert.equal(pipeline.found.length, 1);
+  assert.equal(pipeline.found[0].job.title, 'React Native Developer');
 });

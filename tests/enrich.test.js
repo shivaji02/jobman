@@ -119,3 +119,37 @@ test('enricher: per-host pacing serialises requests to one host', async () => {
   times.sort();
   assert.ok(times[2] - times[0] >= 150, `requests should be spaced (${times.map((t) => t - times[0])})`);
 });
+
+test('enricher: a short first read of a late-loading page is re-read before giving up (Naukri 2026-11-28)', async () => {
+  const { createEnricher } = require('../src/core/enrich');
+  let reads = 0;
+  const newPage = async () => ({
+    goto: async () => {},
+    evaluate: async () => (++reads === 1 ? { title: 'Job', text: 'Short stub.', via: 'json-ld' } : { title: 'Job', text: 'React Native, TypeScript, Node.js. '.repeat(20), via: 'selector' }),
+    close: async () => {},
+  });
+  const e = createEnricher({ newPage, useCache: false, hostGapMs: {}, logger: { info() {}, warn() {}, debug() {} } });
+  const r = await e.enrich({ url: 'https://www.naukri.com/job-listings-react-native-x-1' });
+  assert.equal(r.ok, true);
+  assert.ok(r.text.length >= 400);
+  assert.equal(reads, 2);
+});
+
+test('enricher: a page location (Wellfound header) is returned and kept in the cache', async () => {
+  const fs = require('fs'); const os = require('os'); const path = require('path');
+  const { createEnricher } = require('../src/core/enrich');
+  const cacheFile = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'enr-')), 'c.json');
+  const newPage = async () => ({
+    goto: async () => {},
+    evaluate: async () => ({ title: 'RN at Livaa • Hyderabad | Wellfound', text: 'React Native, TypeScript. '.repeat(30), via: 'selector', location: 'Hyderabad' }),
+    close: async () => {},
+  });
+  const opts = { newPage, cacheFile, hostGapMs: {}, logger: { info() {}, warn() {}, debug() {} } };
+  const e = createEnricher(opts);
+  const r = await e.enrich({ url: 'https://wellfound.com/jobs/5143302-mobile-developer' });
+  assert.equal(r.location, 'Hyderabad');
+  e.flush();
+  const again = await createEnricher(opts).enrich({ url: 'https://wellfound.com/jobs/5143302-mobile-developer' });
+  assert.equal(again.cached, true);
+  assert.equal(again.location, 'Hyderabad');
+});
