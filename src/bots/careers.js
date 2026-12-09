@@ -49,6 +49,8 @@ const BOARD_TIMEOUT_MS = Number(process.env.JOBMAN_CAREERS_BOARD_TIMEOUT_MS) || 
 /** A posting-detail read longer than this is handled as "description unavailable". */
 const POSTING_TIMEOUT_MS = Number(process.env.JOBMAN_CAREERS_POSTING_TIMEOUT_MS) || 90_000;
 const PROGRESS_EVERY_MS = Number(process.env.JOBMAN_CAREERS_PROGRESS_MS) || 60_000;
+/** Total wall-clock budget for the careers run; override with JOBMAN_CAREERS_BUDGET_MS. */
+const CAREERS_BUDGET_MS = Number(process.env.JOBMAN_CAREERS_BUDGET_MS) || 8 * 60_000;
 
 /**
  * Discovery pre-filter. On 2026-11-05, 3,334 of 3,624 board postings were
@@ -247,7 +249,7 @@ async function streamCareers({
 
 const SITE = 'Careers';
 
-async function run({ dedup, dryRun, profile, newPage, approvedJobs = [], pipeline = null, portal = 'careers', isStopping = () => false }) {
+async function run({ dedup, dryRun, profile, newPage, approvedJobs = [], pipeline = null, portal = 'careers', isStopping = () => false, budgetMs = CAREERS_BUDGET_MS }) {
   const results = emptyResults();
   // Grow the directory a little every run through the public ATS APIs (no Google needed).
   try {
@@ -259,7 +261,22 @@ async function run({ dedup, dryRun, profile, newPage, approvedJobs = [], pipelin
   }
   const companies = directory
     .list()
-    .filter((c) => FETCHERS[c.ats] && c.token && !AGGREGATOR_ATS_TOKENS.has(String(c.token).toLowerCase()) && (c.ats !== 'workday' || (c.host && c.site)));
+    .filter((c) => FETCHERS[c.ats] && c.token && !AGGREGATOR_ATS_TOKENS.has(String(c.token).toLowerCase()) && (c.ats !== 'workday' || (c.host && c.site)))
+    // Least-recently-checked first so a budget cap rotates through all companies over multiple runs.
+    .sort((a, b) => {
+      const ta = a.lastChecked ? new Date(a.lastChecked).getTime() : 0;
+      const tb = b.lastChecked ? new Date(b.lastChecked).getTime() : 0;
+      return ta - tb;
+    });
+
+  // Budget timer: stop reading boards after the wall-clock cap (default 8 min).
+  let budgetExpired = false;
+  const budgetTimer = setTimeout(() => {
+    budgetExpired = true;
+    logger.info(`[careers] budget of ${Math.round(budgetMs / 60_000)} min reached — stopping board reads`);
+  }, budgetMs);
+  budgetTimer.unref?.();
+  const isBudgetOrStopping = () => budgetExpired || isStopping();
 
   const seen = new Set();
   let boardsSaved = 0;
@@ -335,9 +352,10 @@ async function run({ dedup, dryRun, profile, newPage, approvedJobs = [], pipelin
     onBoardDone,
     enrich,
     handle,
-    isStopping,
+    isStopping: isBudgetOrStopping,
     onProgress: () => {},
   });
+  clearTimeout(budgetTimer);
   directory.save();
   logger.info(`[careers] ${stats.boardsDone}/${stats.boards} boards read (${stats.boardsTimedOut} timed out, ${stats.boardsFailed} failed) · ${stats.candidates} India candidates · ${stats.handled} handled${stats.skippedOnStop ? ` · ${stats.skippedOnStop} skipped on stop` : ''}`);
   return results;

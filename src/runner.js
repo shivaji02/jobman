@@ -30,6 +30,7 @@ const PORTALS_IN_PRIORITY_ORDER = [
   'careers',
   'instahyre',
   'naukri',
+  'hirist',
   'linkedin',
   'indeed',
   'foundit',
@@ -42,6 +43,7 @@ const BOTS = {
   google: require('./bots/google'),
   instahyre: require('./bots/instahyre'),
   naukri: require('./bots/naukri'),
+  hirist: require('./bots/hirist'),
   linkedin: require('./bots/linkedin'),
   talent: require('./bots/talent'),
   foundit: require('./bots/foundit'),
@@ -52,7 +54,7 @@ const BOTS = {
 };
 
 /** Portals that leave manual-apply / failed tabs open for user review. */
-const KEEP_TABS_PORTALS = new Set(['google', 'careers', 'naukri', 'linkedin', 'talent', 'foundit', 'indeed', 'wellfound']);
+const KEEP_TABS_PORTALS = new Set(['google', 'careers', 'naukri', 'hirist', 'linkedin', 'talent', 'foundit', 'indeed', 'wellfound']);
 
 let activeKeepBrowser = null;
 let sigintHookInstalled = false;

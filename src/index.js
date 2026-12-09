@@ -90,7 +90,7 @@ program
 
 program
   .command('run <portal>')
-  .description('run a single portal: google | careers | instahyre | naukri | linkedin | talent | foundit | indeed | wellfound | yourstory')
+  .description('run a single portal: google | careers | instahyre | naukri | hirist | linkedin | talent | foundit | indeed | wellfound | yourstory')
   .option('--dry-run', 'do everything except click Apply; log what would happen', false)
   .action(async (portal, opts) => {
     if (!ALL_PORTALS.includes(portal)) {
